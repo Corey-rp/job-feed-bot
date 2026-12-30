@@ -4,9 +4,9 @@
 
 **Every tech internship and new grad role from the top GitHub job lists, in one place.**
 
-![Open Roles](https://img.shields.io/badge/Open%20Roles-4035-brightgreen) ![Posted Today](https://img.shields.io/badge/Posted%20Today-131-orange) ![Companies](https://img.shields.io/badge/Companies-1557-blue) ![Stars](https://img.shields.io/github/stars/Corey-rp/job-feed-bot?style=flat&color=yellow)
+![Open Roles](https://img.shields.io/badge/Open%20Roles-4027-brightgreen) ![Posted Today](https://img.shields.io/badge/Posted%20Today-51-orange) ![Companies](https://img.shields.io/badge/Companies-1554-blue) ![Stars](https://img.shields.io/github/stars/Corey-rp/job-feed-bot?style=flat&color=yellow)
 
-_Last updated: Dec 30, 2026 00:36 UTC_
+_Last updated: Dec 30, 2026 07:18 UTC_
 
 </div>
 
@@ -24,9 +24,9 @@ The table updates automatically every 15 minutes and shows roles posted in the l
 
 ## Jump to
 
-**Internships:** [💻 Software Engineering (865)](#intern-swe) · [🎨 Front End (26)](#intern-frontend) · [🤖 Data / AI / ML (1277)](#intern-data) · [📈 Quant (43)](#intern-quant) · [📱 Product (105)](#intern-pm) · [🔧 Hardware (420)](#intern-hardware) · [🧩 Other (89)](#intern-other)
+**Internships:** [💻 Software Engineering (864)](#intern-swe) · [🎨 Front End (26)](#intern-frontend) · [🤖 Data / AI / ML (1277)](#intern-data) · [📈 Quant (41)](#intern-quant) · [📱 Product (104)](#intern-pm) · [🔧 Hardware (422)](#intern-hardware) · [🧩 Other (89)](#intern-other)
 
-**New Grads:** [💻 Software Engineering (448)](#newgrad-swe) · [🎨 Front End (13)](#newgrad-frontend) · [🤖 Data / AI / ML (356)](#newgrad-data) · [📈 Quant (16)](#newgrad-quant) · [📱 Product (37)](#newgrad-pm) · [🔧 Hardware (334)](#newgrad-hardware) · [🧩 Other (6)](#newgrad-other)
+**New Grads:** [💻 Software Engineering (443)](#newgrad-swe) · [🎨 Front End (13)](#newgrad-frontend) · [🤖 Data / AI / ML (356)](#newgrad-data) · [📈 Quant (16)](#newgrad-quant) · [📱 Product (37)](#newgrad-pm) · [🔧 Hardware (333)](#newgrad-hardware) · [🧩 Other (6)](#newgrad-other)
 
 ---
 
@@ -54,26 +54,26 @@ The table updates automatically every 15 minutes and shows roles posted in the l
 | **Woven** | [Software Engineer Intern - Tooling](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply) | Ann Arbor, MI | 0d |
 | **Woven by Toyota** | [Software Engineer Intern, Tooling](https://go.vansh.nyc/2cq) | Ann Arbor, MI | 0d |
 | **Jack Henry** | [AI Platform Support Engineer Intern](https://jackhenry.avature.net/careers/JobDetail/17712) | Allen, TX, Springfield, MO | 0d |
-| **Forj Medical** | [Software Engineer Intern - Summer 2027](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073) | Vadnais Heights, MN | 0d |
-| **Forj Medical** | [Design Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085) | St Paul, MN | 0d |
-| **Precision Strip** | [Software Developer Intern](https://go.vansh.nyc/2cP) | Minster, OH | 0d |
-| **United States Steel** | [Software Engineer Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655) | Pittsburgh, PA | 0d |
-| **United States Steel** | [IT / Software Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) | Fairfield, AL | 0d |
-| **Progress Rail** | [Software Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481) | Southlake, TX | 0d |
-| **Progress Rail** | [AI Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478) | La Grange, IL | 0d |
-| **Progress Rail** | [AI Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) | Southlake, TX | 0d |
-| **Progress Rail** | [Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323) | Southlake, TX | 0d |
-| **BAE Systems** | [Technical 3 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180) | United States | 0d |
-| **BAE Systems** | [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154) | Manchester, NH, Nashua, NH +2 | 0d |
-| **BAE Systems** | [Technical Intern 4](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043) | Manchester, NH, Nashua, NH +2 | 0d |
-| **BAE Systems** | [Software Intern 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042) | Manchester, NH, Nashua, NH +2 | 0d |
-| **BAE Systems** | [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764) | Fort Wayne, IN | 0d |
-| **BAE Systems** | [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307049) | Durham, NC | 0d |
-| **BAE Systems** | [Software Engineer 1 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347) | United States | 0d |
-| **General Atomics** | [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048) | Tyngsborough, MA | 0d |
-| **General Atomics** | [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636) | United States | 0d |
-| **General Atomics** | [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938) | Charlottesville, VA | 0d |
-| **Cologix** | [Data Center AI and Software Development Intern](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) | Columbus, OH | 0d |
+| **Forj Medical** | [Software Engineer Intern - Summer 2027](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073) | Vadnais Heights, MN | 1d |
+| **Forj Medical** | [Design Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085) | St Paul, MN | 1d |
+| **Precision Strip** | [Software Developer Intern](https://go.vansh.nyc/2cP) | Minster, OH | 1d |
+| **United States Steel** | [Software Engineer Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655) | Pittsburgh, PA | 1d |
+| **United States Steel** | [IT / Software Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) | Fairfield, AL | 1d |
+| **Progress Rail** | [Software Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481) | Southlake, TX | 1d |
+| **Progress Rail** | [AI Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478) | La Grange, IL | 1d |
+| **Progress Rail** | [AI Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) | Southlake, TX | 1d |
+| **Progress Rail** | [Intern 3 - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323) | Southlake, TX | 1d |
+| **BAE Systems** | [Technical 3 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180) | United States | 1d |
+| **BAE Systems** | [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154) | Manchester, NH, Nashua, NH +2 | 1d |
+| **BAE Systems** | [Technical Intern 4](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043) | Manchester, NH, Nashua, NH +2 | 1d |
+| **BAE Systems** | [Software Intern 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042) | Manchester, NH, Nashua, NH +2 | 1d |
+| **BAE Systems** | [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764) | Fort Wayne, IN | 1d |
+| **BAE Systems** | [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307049) | Durham, NC | 1d |
+| **BAE Systems** | [Software Engineer 1 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347) | United States | 1d |
+| **General Atomics** | [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048) | Tyngsborough, MA | 1d |
+| **General Atomics** | [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636) | United States | 1d |
+| **General Atomics** | [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938) | Charlottesville, VA | 1d |
+| **Cologix** | [Data Center AI and Software Development Intern](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) | Columbus, OH | 1d |
 | **Altis** | [Software Engineering Intern](https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true) | NYC | 1d |
 | **Altis** | [Software Engineering Intern](https://go.vansh.nyc/2cy) | New York, NY | 1d |
 | **OMERS** | [Full-Stack Developer Intern](https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654) | Toronto, ON, Canada | 1d |
@@ -118,7 +118,7 @@ The table updates automatically every 15 minutes and shows roles posted in the l
 | **Sargent & Lundy** | [Cyber Security Intern](https://go.vansh.nyc/2bn) | Chicago, IL | 2d |
 | **Tyler Technologies** | [DevOps Engineer Intern](https://go.vansh.nyc/2c7) | Plano, TX | 2d |
 | **American Industrial Transport** | [Software Development & Quality Assurance Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) | St Charles, MO | 2d |
-| **CLEAR** | [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848) | NYC | 2d |
+| **CLEAR** | [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848) | NYC | 3d |
 | **Kentucky Personnel Cabinet** | [Team Kentucky Internship Program - Public Protection, Office of Information Tec…](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) | Frankfort, KY | 3d |
 | **Cuyahoga Community College** | [Computer Science Intern](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) | Parma, OH | 3d |
 | **ACS Technologies** | [Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) | Florence, SC, South Carolina +1 | 3d |
@@ -139,7 +139,7 @@ The table updates automatically every 15 minutes and shows roles posted in the l
 | **Design Ready Controls** | [Software Developer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715) | Brooklyn Park, MN | 3d |
 | **Farm Bureau Financial Services** | [Information Technology Intern](https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs) | West Des Moines, IA | 3d |
 
-_+765 more not shown_
+_+764 more not shown_
 
 <a id="intern-frontend"></a>
 
@@ -152,7 +152,7 @@ _+765 more not shown_
 | **Autodesk** | [Software Engineer Intern - JavaScript, Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154045294) | Sheffield, UK | 4d |
 | **IBM** | [Applied AI Specialist Intern - Front-End Development](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056) | Bedford, NS, Canada | 4d |
 | **Pegasystems** | [UX Engineering Intern](https://go.vansh.nyc/296) | Waltham, MA | 6d |
-| **Pegasystems** | [UI Engineering Intern](https://go.vansh.nyc/291) | United States | 6d |
+| **Pegasystems** | [UI Engineering Intern](https://go.vansh.nyc/291) | United States | 7d |
 | **Motorola Solutions** | [Front End Software Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544) | Glasgow, UK | 9d |
 | **Tesla** | [Software Engineer Intern - Vehicle UI Development](https://www.tesla.com/careers/search/job/283995) | Palo Alto, CA | 11d |
 | **Evolve Technology** | [Front-End Software Engineer Intern](https://apply.workable.com/evolv-technology/j/164E81E772/apply) | Waltham, MA | 11d |
@@ -171,7 +171,7 @@ _+765 more not shown_
 | **Adobe** | [Design Engineer Intern](https://go.vansh.nyc/1XW) | San Francisco, CA, San Jose, CA | 20d |
 | **University of Nevada, Reno** | [Junior Web Developer Intern - Student Worker](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) | Reno, NV | 22d |
 | **Systems Planning and Analysis** | [UI/UX Software Intern](https://go.vansh.nyc/1U6) | Perry, UT | 23d |
-| **SK hynix memory solutions America Inc.** | [ECC Design Engineering Intern](https://go.vansh.nyc/1PL) | San Jose, CA | 26d |
+| **SK hynix memory solutions America Inc.** | [ECC Design Engineering Intern](https://go.vansh.nyc/1PL) | San Jose, CA | 27d |
 | **Microsoft** | [UX Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393557078228) | Redmond, WA | 28d |
 
 <a id="intern-data"></a>
@@ -189,24 +189,25 @@ _+765 more not shown_
 | **Qualcomm** | [Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams](https://qualcomm.eightfold.ai/careers/job/446723037891) | Boulder, CO, San Diego, CA | 0d |
 | **Qualcomm** | [Machine Learning / AI Engineer Intern, Government Technologies](https://go.vansh.nyc/2cC) | Boulder, CO, San Diego, CA | 0d |
 | **Turner & Townsend** | [Digital Intern Co-op](https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954) | Toronto, ON, Canada | 0d |
-| **ALTREN AI** | [AI Data Science Intern](https://apply.workable.com/altrenai/j/1206BF981C/apply) | London, UK | 0d |
-| **ALTREN AI** | [AI Data Science Intern - Simulation Optimization and Reinforcement Learning](https://apply.workable.com/altrenai/j/263B34D737/apply) | Santa Monica, CA | 0d |
-| **BAE Systems** | [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304264) | Westminster, CO, Boulder, CO | 0d |
-| **Archer Daniels Midland** | [Audit Data Analytics Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907) | Decatur, IL | 0d |
-| **Archer Daniels Midland** | [Power BI & Database Management Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238) | Decatur, IL | 0d |
-| **Port Authority NY NJ** | [Summer Intern - E-ZPass Customer Service & Data Analytics](https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false) | NYC | 0d |
-| **Port Authority NY NJ** | [Customer Service & Data Analytics Intern, E-ZPass](https://go.vansh.nyc/2cg) | New York, NY | 0d |
-| **Cologix** | [Business Intelligence & Data Analytics Intern](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) | Ashburn, VA, Columbus, OH +1 | 0d |
-| **Cologix** | [Software Development Intern, Data Center AI](https://go.vansh.nyc/2ce) | Columbus, OH | 0d |
-| **Institute of Foundation Models** | [AI Research Intern - Product](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8/apply) | Sunnyvale, CA | 0d |
-| **Bitdeer** | [Research Engineer Model Efficiency Intern](https://bitdeer.breezy.hr/p/c45e44fa50c6/apply) | Austin, TX, Singapore | 0d |
-| **Bitdeer** | [Research Engineer Intern, Model Efficiency](https://go.vansh.nyc/2cd) | Austin, TX | 0d |
+| **ALTREN AI** | [AI Data Science Intern](https://apply.workable.com/altrenai/j/1206BF981C/apply) | London, UK | 1d |
+| **ALTREN AI** | [AI Data Science Intern - Simulation Optimization and Reinforcement Learning](https://apply.workable.com/altrenai/j/263B34D737/apply) | Santa Monica, CA | 1d |
+| **BAE Systems** | [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304264) | Westminster, CO, Boulder, CO | 1d |
+| **Archer Daniels Midland** | [Audit Data Analytics Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907) | Decatur, IL | 1d |
+| **Archer Daniels Midland** | [Power BI & Database Management Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238) | Decatur, IL | 1d |
+| **Port Authority NY NJ** | [Summer Intern - E-ZPass Customer Service & Data Analytics](https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false) | NYC | 1d |
+| **Port Authority NY NJ** | [Customer Service & Data Analytics Intern, E-ZPass](https://go.vansh.nyc/2cg) | New York, NY | 1d |
+| **Cologix** | [Business Intelligence & Data Analytics Intern](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply) | Ashburn, VA, Columbus, OH +1 | 1d |
+| **Cologix** | [Software Development Intern, Data Center AI](https://go.vansh.nyc/2ce) | Columbus, OH | 1d |
+| **Institute of Foundation Models** | [AI Research Intern - Product](https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8/apply) | Sunnyvale, CA | 1d |
+| **Bitdeer** | [Research Engineer Model Efficiency Intern](https://bitdeer.breezy.hr/p/c45e44fa50c6/apply) | Austin, TX, Singapore | 1d |
+| **Bitdeer** | [Research Engineer Intern, Model Efficiency](https://go.vansh.nyc/2cd) | Austin, TX | 1d |
 | **Bank of Montreal** | [Data Science Analyst Co-op Intern - Audit AI & Analytics](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1) | Toronto, ON, Canada | 1d |
 | **FHLBank Topeka** | [Data Management and Analytics Intern](https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410) | Topeka, KS | 1d |
 | **Genentech** | [Public Affairs & Access: Evidence for Access Intern - Technical Institute](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Public-Affairs---Access--Evidence-for-Access--Technical-Institute_202612-131036) | South SF | 1d |
 | **OMERS** | [Data Analyst Intern - Capital Market Finance](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) | Toronto, ON, Canada | 1d |
 | **OMERS** | [Investment Data Operations Analyst Intern](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student-Analyst--Investment-Data-Operations--Summer-2027--4-Months-_JR-8649) | Toronto, ON, Canada | 1d |
 | **OMERS** | [Data Engineering Student Intern - Analytics & AI, 8 Months](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653) | Toronto, ON, Canada | 1d |
+| **Takeda** | [AI/ML for Drug Discovery Intern](https://go.vansh.nyc/2cT) | Cambridge, MA | 1d |
 | **Boston Children's Hospital** | [Clinical Informatics Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860) | Boston, MA | 1d |
 | **Boston Children's Hospital** | [AI + Healthcare Intern - COACH College Program](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854) | Boston, MA | 1d |
 | **Boston Children's Hospital** | [Machine Learning in Brain Image Analysis Intern - COACH College](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774) | Boston, MA | 1d |
@@ -279,7 +280,6 @@ _+765 more not shown_
 | **RouteOne** | [Business Intelligence Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1) | Farmington Hills, MI | 2d |
 | **TransTech Group** | [Business Data Analyst Intern - AI & Fabric](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1) | Chagrin Falls, OH | 2d |
 | **Associated** | [Lifecycle Analyst Intern](https://myjobs.adp.com/associated/cx/job-details?reqId=5001243193106) | Hanover Park, IL | 2d |
-| **Seminole Electric Cooperative** | [Load Forecasting Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=63c8eb61-8f10-4ecf-bbae-279ca27342ae&jobId=9201109824191_1&requisitionId=9201109824191_1) | Tampa, FL | 2d |
 
 _+1177 more not shown_
 
@@ -290,7 +290,7 @@ _+1177 more not shown_
 | Company | Role | Location | Age |
 |---|---|---|---|
 | **Engineers Gate** | [Quantitative Researcher Intern](https://job-boards.greenhouse.io/engineersgate/jobs/8521152) | NYC | 0d |
-| **ALTREN AI** | [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) | Santa Monica, CA | 0d |
+| **ALTREN AI** | [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) | Santa Monica, CA | 1d |
 | **Bank of Montreal** | [Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2) | Toronto, ON, Canada | 1d |
 | **The Energy Authority** | [Energy Market Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1) | Bellevue, WA | 3d |
 | **Deloitte** | [Analyst Intern - Financial Engineering & Modeling](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors) | Toronto, ON, Canada | 4d |
@@ -330,8 +330,6 @@ _+1177 more not shown_
 | **First Citizens BancShares** | [Model Risk/Validation Intern - Model Risk Management/Validation](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) | Raleigh, NC | 26d |
 | **The Hartford** | [Model & AI Risk Management Intern](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969) | Hartford, CT | 29d |
 | **Washington Nationals** | [Major League Operations Intern](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72) | Washington, DC | 29d |
-| **Dymon Asia Capital** | [Quantitative Engineering & Data Internship - Systematic Futures](https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201) | London, UK, Singapore | 29d |
-| **Dymon Asia Capital** | [Quantitative Research Intern - Systematic Futures](https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201) | London, UK, Singapore | 29d |
 
 <a id="intern-pm"></a>
 
@@ -340,7 +338,7 @@ _+1177 more not shown_
 | Company | Role | Location | Age |
 |---|---|---|---|
 | **Just Born** | [Innovation Intern - Summer 2027](https://justborn.csod.com/ux/ats/careersite/1/requisition/373/application?c=justborn) | Bethlehem, PA | 0d |
-| **Progress Rail** | [Product Management Intern - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) | La Grange, IL | 0d |
+| **Progress Rail** | [Product Management Intern - Student Support](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475) | La Grange, IL | 1d |
 | **Salesforce** | [Product Management Intern - Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) | Seattle, WA, SF +1 | 1d |
 | **Salesforce** | [Product Management Intern, Enterprise Security](https://go.vansh.nyc/2cL) | Seattle, WA, San Francisco, CA +1 | 1d |
 | **Apex Tool Group** | [Product Management Intern](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) | Hunt Valley, Cockeysville, MD | 1d |
@@ -349,8 +347,8 @@ _+1177 more not shown_
 | **Bank of Montreal** | [Product and Strategy Intern Co-op](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601-1) | Toronto, ON, Canada | 2d |
 | **Canadian Tire** | [Digital Customer Experience Student Intern](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644) | Oakville, ON, Canada | 2d |
 | **NVIDIA** | [Product Management MBA Intern - Gaming, Content Creation, And PC AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) | United States | 2d |
-| **CLEAR** | [Product Intern - Travel](https://job-boards.greenhouse.io/clear/jobs/8507148) | NYC | 2d |
-| **CLEAR** | [Product Intern](https://job-boards.greenhouse.io/clear/jobs/8507034) | NYC | 2d |
+| **CLEAR** | [Product Intern - Travel](https://job-boards.greenhouse.io/clear/jobs/8507148) | NYC | 3d |
+| **CLEAR** | [Product Intern](https://job-boards.greenhouse.io/clear/jobs/8507034) | NYC | 3d |
 | **American Society of Anesthesiologists** | [Quality Summer Intern - Product Management](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) | Schaumburg, IL | 3d |
 | **Boats Group** | [Product Manager Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) | Miami, FL | 3d |
 | **New York Power Authority** | [Product Development Intern](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) | White Plains, NY | 3d |
@@ -366,10 +364,10 @@ _+1177 more not shown_
 | **iA** | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1) | Binghamton, NY | 4d |
 | **LG Energy Solution Vertech** | [Product Management Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856277462_1&requisitionId=9201856277462_1) | Westborough, MA | 4d |
 | **Amazon** | [Technical Product Manager Intern](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Vancouver, BC, Canada | 5d |
-| **Consumers Credit Union** | [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Lake Forest, IL | 5d |
+| **Consumers Credit Union** | [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Lake Forest, IL | 6d |
 | **tarte cosmetics** | [Product Development Intern](https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply) | NYC | 6d |
 | **INNIO** | [Product Management Intern](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | Waukesha, WI | 6d |
-| **Pegasystems** | [Product Management Intern](https://go.vansh.nyc/293) | Waltham, MA | 6d |
+| **Pegasystems** | [Product Management Intern](https://go.vansh.nyc/293) | Waltham, MA | 7d |
 | **Adobe** | [GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) | San Jose, CA | 7d |
 | **Henry Ford Health** | [Product Operations Intern - Government Products](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Remote in USA, Troy, MI | 8d |
 | **SharkNinja** | [Product Development Intern](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Needham, MA | 8d |
@@ -382,14 +380,13 @@ _+1177 more not shown_
 | **Salesforce** | [Product & Program Management Intern](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) | SF, NYC | 12d |
 | **WEG** | [Product Management Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) | Duluth, GA | 12d |
 | **3M** | [MBA Product Management Intern - Transportation & Electronics Business Group, TE…](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) | Maplewood, MN | 13d |
-| **State Street** | [Product Intern - Data Intelligence](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Boston, MA | 13d |
 | **Trimble** | [Product Management Intern](https://go.vansh.nyc/24C) | Westminster, CO | 13d |
 | **Caterpillar** | [Product Management Intern](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673) | Peterborough, UK | 14d |
 | **Genentech** | [Data and Digital Catalysts Intern](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043) | South SF | 14d |
 | **Trimble** | [Software Product Manager Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) | Westminster, CO | 14d |
 | **Oscar Health** | [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | NYC | 14d |
 | **Akamai Technologies** | [Product Management Intern](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | Remote in USA | 14d |
-| **Carnival Corporation** | [Ecommerce Product Intern](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) | Fort Lauderdale, FL | 14d |
+| **Carnival Corporation** | [Ecommerce Product Intern](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) | Fort Lauderdale, FL | 15d |
 | **GE Vernova** | [Product Management Leadership Program Intern](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) | Schenectady, NY | 15d |
 | **InterMetro Industries** | [Product Management Intern](https://www.paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173) | Wilkes-Barre, PA | 15d |
 | **NVIDIA** | [Industrial Automation and Simulation Intern - Omniverse Product Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Canada, Santa Clara, CA +1 | 15d |
@@ -397,16 +394,16 @@ _+1177 more not shown_
 | **QTS** | [Associate Product Owner Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) | Duluth, GA | 15d |
 | **Samsung** | [Product Management Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) | Plano, TX | 15d |
 | **ProCogia** | [Product Management Intern](https://procogia.com/about-us/careers/?gh_jid=5510009008) | Vancouver, BC, Canada | 15d |
-| **Boardwalk Pipelines** | [Innovation & Product Management Intern](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585) | Houston, TX | 15d |
+| **Boardwalk Pipelines** | [Innovation & Product Management Intern](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585) | Houston, TX | 16d |
 | **Royal Bank of Canada** | [Product Management Analyst Intern - CDO](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773-1) | Toronto, ON, Canada | 16d |
 | **Royal Bank of Canada** | [Product Management Analyst Intern - Chief Data Office](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Product-Management-Analyst-Intern--4-Months-_R-0000194773) | Toronto, ON, Canada | 16d |
 | **Royal Bank of Canada** | [Student Intern - Product Delivery and Growth - Commercial Banking](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028-1) | Toronto, ON, Canada | 16d |
-| **Tesla** | [Product Engineer Intern - Applications Engineering](https://www.tesla.com/careers/search/job/292724) | Fremont, CA | 17d |
+| **Tesla** | [Product Engineer Intern - Applications Engineering](https://www.tesla.com/careers/search/job/292724) | Fremont, CA | 18d |
 | **Pinterest** | [Product Manager Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | SF | 18d |
 | **DocuSign** | [Product Manager Intern, Abuse Protection](https://go.vansh.nyc/1YX) | San Francisco, CA | 18d |
 | **TikTok** | [AI Product Manager Intern](https://lifeattiktok.com/search/7717548092419442949) | San Jose, CA | 18d |
 | **Allianz** | [Digital Platforms Intern](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) | Richmond, VA | 18d |
-| **Vontier** | [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) | Raleigh, NC | 18d |
+| **Vontier** | [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) | Raleigh, NC | 19d |
 | **Elevance Health** | [Commercial Product Development Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) | Atlanta, GA | 19d |
 | **Lloyds Bank** | [Product and Partnerships Industrial Placement Intern](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Leeds-Wellington-Place/Product---Partnerships-Industrial-Placement---Leeds-_163483-1) | Cardiff, UK, Leeds, UK +3 | 19d |
 | **Lloyds Bank** | [Product & Partnerships Industrial Placement Intern](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Cardiff-John-Street/Product---Partnerships-Industrial-Placement---Cardiff-_163479-1) | Cardiff, UK | 19d |
@@ -416,15 +413,15 @@ _+1177 more not shown_
 | **Cigna Group** | [Managed Care Pharmacy Resident - Product Strategy & Development](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Managed-Care-Resident---Evernorth---Remote-Hybrid--Product-Strategy---Development-_26015016) | Bloomington, MN, Remote in USA +2 | 20d |
 | **UMB** | [Data Product Management Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) | Kansas City, MO | 20d |
 | **Smartsheet** | [Product Management Intern - Vsactual Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) | Bellevue, WA | 20d |
-| **Seaman Corporation** | [Product Management & Pricing Intern](https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207) | Wooster, OH | 20d |
+| **Seaman Corporation** | [Product Management & Pricing Intern](https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207) | Wooster, OH | 21d |
 | **Constellation Brands** | [Sales Enablement Product Management Intern](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Sales-Enablement-Product-Management_R-41858) | Rochester, NY, Chicago, IL +1 | 21d |
 | **Sallie Mae** | [College Intern - Product Management - Student Lending](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) | Newark, DE | 21d |
 | **FieldPulse** | [AI Product Manager Intern](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | Dallas, TX | 21d |
 | **RAVE Aerospace** | [Product Management Intern](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) | Brea, CA | 21d |
-| **Klein Tools** | [Product Management Intern](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13549) | Mansfield, TX | 21d |
-| **Klein Tools** | [Product Management Intern](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13503) | Lincolnshire, IL | 21d |
+| **Klein Tools** | [Product Management Intern](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13549) | Mansfield, TX | 22d |
+| **Klein Tools** | [Product Management Intern](https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13503) | Lincolnshire, IL | 22d |
 | **NVIDIA** | [Product Management MBA Intern - Gaming - Content Creation And PC AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) | Canada, Santa Clara, CA +1 | 22d |
-| **Midwest BankCentre** | [Digital Product Management Intern](https://jobs.dayforcehcm.com/en-US/midwestbankcentre/candidateportal/jobs/2465) | St. Louis, MO | 22d |
+| **Midwest BankCentre** | [Digital Product Management Intern](https://jobs.dayforcehcm.com/en-US/midwestbankcentre/candidateportal/jobs/2465) | St. Louis, MO | 23d |
 | **CoStar Group** | [Product Intern](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1) | Richmond, VA | 23d |
 | **Iridium Communications** | [Product Management (Sales & Marketing) Intern](https://go.vansh.nyc/1Uh) 🇺🇸 | McLean, VA | 23d |
 | **NVIDIA** | [Product Management MBA Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | Canada, Santa Clara, CA +1 | 23d |
@@ -435,12 +432,13 @@ _+1177 more not shown_
 | **Honeywell** | [Product Management Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518) | Richardson, TX | 26d |
 | **TE Connectivity** | [Product Management Intern](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) | Middletown, PA | 26d |
 | **Schneider Electric** | [Product & Marketing Intern](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) | Boston, MA, Nashville, TN | 26d |
-| **WoodmenLife** | [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) | Omaha, NE | 26d |
+| **WoodmenLife** | [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009) | Omaha, NE | 27d |
 | **Lennox International** | [Product Management Intern](https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false) | Columbia, SC | 27d |
 | **Panduit** | [Product Management Intern](https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438) | Tinley Park, IL | 27d |
 | **Staples** | [Print & Marketing Services Intern](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) | Framingham, MA | 27d |
+| **Philips** | [MBA Marketing Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270) | San Diego, CA | 28d |
 
-_+5 more not shown_
+_+4 more not shown_
 
 <a id="intern-hardware"></a>
 
@@ -454,14 +452,16 @@ _+5 more not shown_
 | **Woven** | [Software Engineer Intern - Embedded](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply) | Palo Alto, CA, Ann Arbor, MI | 0d |
 | **Woven by Toyota** | [Software Engineer Intern, Embedded](https://go.vansh.nyc/2cr) | Palo Alto, CA, Ann Arbor, MI | 0d |
 | **Magma Space** | [Embedded Software Engineering Intern](https://go.vansh.nyc/2co) | Washington, DC | 0d |
-| **Redwire** | [Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f) | Centennial, CO | 0d |
-| **BAE Systems** | [Software Engineer 2 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469) | Wayne, NJ | 0d |
-| **BAE Systems** | [Technical Intern 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222) | United States | 0d |
-| **BAE Systems** | [Technical Intern 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355) | Cedar Rapids, IA | 0d |
-| **BAE Systems** | [Technical Intern 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307594) | Endicott, NY | 0d |
-| **General Atomics** | [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238083) | Fredericksburg, VA | 0d |
+| **Redwire** | [Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f) | Centennial, CO | 1d |
+| **BAE Systems** | [Software Engineer 2 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469) | Wayne, NJ | 1d |
+| **BAE Systems** | [Technical Intern 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222) | United States | 1d |
+| **BAE Systems** | [Technical Intern 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355) | Cedar Rapids, IA | 1d |
+| **BAE Systems** | [Technical Intern 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307594) | Endicott, NY | 1d |
+| **General Atomics** | [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238083) | Fredericksburg, VA | 1d |
 | **GlobalFoundries** | [Design Engineer Intern - CPU IP Engineering](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1) | Santa Clara, CA | 1d |
 | **Parsons** | [Electro-Optical Systems / Computer Vision Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936) | Westminster, CO | 1d |
+| **TSC** | [Computer Engineer Intern](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) | Plymouth, MA | 1d |
+| **TSC** | [Hardware Engineering Spring Intern](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2) | Plymouth, MA | 1d |
 | **AMETEK** | [Integrated Production Services Design Intern](https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1461499500/?ats=successfactors) | Pasadena, CA | 1d |
 | **Murata Americas** | [Analog Design Intern](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) | San Diego, CA | 1d |
 | **Murata Americas** | [RFIC Design Intern](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1434048800/?ats=successfactors) | San Diego, CA | 1d |
@@ -477,7 +477,7 @@ _+5 more not shown_
 | **Ingersoll Rand** | [Power Tools and Lifting Engineering Intern](https://careers.irco.com/job/Hampton-PTL-Engineering-Intern-2027-NJ-08827/1428129900/?ats=successfactors) | Hampton, NJ | 1d |
 | **KiddeFenwal** | [Embedded Software Engineering Co-op Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44) | Ashland, MA | 1d |
 | **Spectral AI** | [Hardware Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6) | Dallas, TX | 1d |
-| **ASRC Federal** | [Electronics Technician Intern](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276) | Michigan | 1d |
+| **ASRC Federal** | [Electronics Technician Intern](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276) | Michigan | 2d |
 | **Teledyne** | [College Intern - Technical](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433) | Woodridge, IL | 2d |
 | **HORIBA** | [Technical Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1) | United States | 2d |
 | **Advantest** | [Electrical Engineer Intern](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700) | San Jose, CA | 2d |
@@ -546,10 +546,8 @@ _+5 more not shown_
 | **MIT Lincoln Laboratory** | [Summer Research Program Intern - Quantum-Enabled Computation Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Quantum-Enabled-Computation-(Group-08-89%29-MA-02420/1440162000/?ats=successfactors) | Lexington, MA | 3d |
 | **MIT Lincoln Laboratory** | [Printed Circuit Board Designer Co-op - Group](https://careers.ll.mit.edu/job/Lexington-Printed%C2%A0Circuit%C2%A0Board-Designer-Co-Op-(6-month-term%29-Group-07-76-MA-02420/1431440800/?ats=successfactors) | Lexington, MA | 3d |
 | **MIT Lincoln Laboratory** | [Rapid Prototyping Electrical Engineer Co-op - Group](https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-(SpringSummer%29-Group-07-77-MA-02420/1451381000/?ats=successfactors) | Lexington, MA | 3d |
-| **MIT Lincoln Laboratory** | [Research Program Intern, Embedded and AI Systems](https://go.vansh.nyc/2ab) | Lexington, MA | 3d |
-| **MIT Lincoln Laboratory** | [Optical Engineer Intern](https://careers.ll.mit.edu/job/Lexington-Optical-Engineering-Intern-Optical-Specialist-(Summer-2027%29-Group-78-MA-02420/1435096800/?ats=successfactors) | Lexington, MA | 3d |
 
-_+320 more not shown_
+_+322 more not shown_
 
 <a id="intern-other"></a>
 
@@ -558,7 +556,7 @@ _+320 more not shown_
 | Company | Role | Location | Age |
 |---|---|---|---|
 | **Turner & Townsend** | [Digital Co-op](https://go.vansh.nyc/2cw) | Toronto, Canada | 0d |
-| **Oshkosh** | [Digital Technology Intern, Application Development](https://go.vansh.nyc/2ck) | Roy, UT | 0d |
+| **Oshkosh** | [Digital Technology Intern, Application Development](https://go.vansh.nyc/2ck) | Roy, UT | 1d |
 | **Keurig Dr Pepper** | [Mobile App Development Co-op, Information Technology](https://go.vansh.nyc/2bI) | Burlington, MA | 1d |
 | **Trans Mountain** | [IT Enablement & Innovation Intern](https://go.vansh.nyc/2bx) | Calgary, Canada | 1d |
 | **ARC Resources** | [Information Management Intern](https://go.vansh.nyc/2bu) | Calgary, Canada | 1d |
@@ -569,7 +567,7 @@ _+320 more not shown_
 | **PSEG** | [IT Intern, EAPS Integration](https://go.vansh.nyc/2aY) | United States | 4d |
 | **Public Service Enterprise Group** | [IT Intern, EAPS Integration](https://go.vansh.nyc/28X) | Newark, NJ | 5d |
 | **Summit Credit Union** | [Information Secruity Internship](https://go.vansh.nyc/29D) | Cottage Grove, WI | 5d |
-| **Trinity** | [Information Risk Management Intern](https://go.vansh.nyc/29y) | Dallas, TX | 5d |
+| **Trinity** | [Information Risk Management Intern](https://go.vansh.nyc/29y) | Dallas, TX | 6d |
 | **Cummins** | [Information Technology Intern](https://go.vansh.nyc/28R) | Columbus, IN | 6d |
 | **General Dynamics Information Technology** | [Technical Intern](https://go.vansh.nyc/281) 🇺🇸 | Falls Church, VA | 7d |
 | **Medical Mutual of Ohio** | [IT Intern](https://go.vansh.nyc/27Z) | Cleveland, OH | 8d |
@@ -584,7 +582,7 @@ _+320 more not shown_
 | **Lockheed Martin** | [College Student Technical Intern](https://go.vansh.nyc/26C) 🇺🇸 | Manassas, VA | 12d |
 | **Synopsys** | [Simulation and Analysis Design Intern](https://go.vansh.nyc/23P) | Canonsburg, PA | 12d |
 | **the South Dakota State Government** | [Informatics Intern](https://go.vansh.nyc/24U) | Pierre, SD | 12d |
-| **Lockheed Martin** | [Technical College Student Intern](https://go.vansh.nyc/25t) | Jupiter, FL | 12d |
+| **Lockheed Martin** | [Technical College Student Intern](https://go.vansh.nyc/25t) | Jupiter, FL | 13d |
 | **Humana** | [Supply Chain & Business Intelligence Intern](https://go.vansh.nyc/24c) | United States | 13d |
 | **Idaho National Laboratory** | [Automated Spectrum Test System Development (ASPECT 2.0) Intern](https://go.vansh.nyc/25j) | Idaho Falls, ID | 13d |
 | **Intel** | [High Speed SerDes Logic Design Intern](https://go.vansh.nyc/23S) | Toronto, Canada | 13d |
@@ -664,24 +662,24 @@ _+320 more not shown_
 | **BNY** | [Associate Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983) | NYC | 0d |
 | **Techary** | [Graduate Developer](https://job-boards.eu.greenhouse.io/techary/jobs/5015838101) | Orpington, UK | 0d |
 | **State of Hawaii** | [Programmer - Band A](https://www.governmentjobs.com/careers/hawaii/jobs/5589651-0) | Hawaii | 0d |
-| **Infinite Computer Solutions** | [Associate Application Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58714) | Indiana | 0d |
-| **Infinite Computer Solutions** | [Application Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62603) | California | 0d |
-| **Treatspace** | [Associate Full-Stack Product Engineer](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) | Pittsburgh, PA | 0d |
-| **Infosys** | [Technology Consultant 1 - Multiple Teams](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2254963) | San Jose, CA | 0d |
-| **Infosys** | [Enterprise AI/Business Analyst - Data & Analytics-Business Consulting](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134) | Houston, TX, Dallas, TX +2 | 0d |
-| **Infosys** | [Generative AI Engineer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350) | Houston, TX, Dallas, TX +3 | 0d |
-| **Infosys** | [Java Fullstack Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255403) | Richardson, TX | 0d |
-| **Infosys** | [Java Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255401) | Richardson, TX | 0d |
-| **Infosys** | [Java Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255597) | Hartford, CT | 0d |
-| **Infosys** | [Healthcare Tech Consultant](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255574) | Tempe, AZ | 0d |
-| **BAE Systems** | [Engineer 2 – Systems](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305685) | Merrimack, NH | 0d |
-| **BAE Systems** | [Software Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305466) | Wayne, NJ | 0d |
-| **BAE Systems** | [Engineering Leadership Development Program 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306934) | Austin, TX, Dallas, TX +7 | 0d |
-| **BAE Systems** | [Software Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308277) | Fort Wayne, IN | 0d |
-| **General Atomics** | [Software Developer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5221148) | United States | 0d |
-| **General Atomics** | [Software Developer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5239122) | Poway, CA | 0d |
-| **General Atomics** | [Software Developer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5223369) | United States | 0d |
-| **Matrix Global** | [AI Engineer](https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E) | Miami, FL | 0d |
+| **Infinite Computer Solutions** | [Associate Application Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58714) | Indiana | 1d |
+| **Infinite Computer Solutions** | [Application Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62603) | California | 1d |
+| **Treatspace** | [Associate Full-Stack Product Engineer](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) | Pittsburgh, PA | 1d |
+| **Infosys** | [Technology Consultant 1 - Multiple Teams](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2254963) | San Jose, CA | 1d |
+| **Infosys** | [Enterprise AI/Business Analyst - Data & Analytics-Business Consulting](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2253134) | Houston, TX, Dallas, TX +2 | 1d |
+| **Infosys** | [Generative AI Engineer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350) | Houston, TX, Dallas, TX +3 | 1d |
+| **Infosys** | [Java Fullstack Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255403) | Richardson, TX | 1d |
+| **Infosys** | [Java Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255401) | Richardson, TX | 1d |
+| **Infosys** | [Java Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255597) | Hartford, CT | 1d |
+| **Infosys** | [Healthcare Tech Consultant](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255574) | Tempe, AZ | 1d |
+| **BAE Systems** | [Engineer 2 – Systems](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305685) | Merrimack, NH | 1d |
+| **BAE Systems** | [Software Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305466) | Wayne, NJ | 1d |
+| **BAE Systems** | [Engineering Leadership Development Program 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306934) | Austin, TX, Dallas, TX +7 | 1d |
+| **BAE Systems** | [Software Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308277) | Fort Wayne, IN | 1d |
+| **General Atomics** | [Software Developer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5221148) | United States | 1d |
+| **General Atomics** | [Software Developer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5239122) | Poway, CA | 1d |
+| **General Atomics** | [Software Developer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5223369) | United States | 1d |
+| **Matrix Global** | [AI Engineer](https://www.comeet.com/jobs/matrix-ifs/19.00F/ai-engineer/AF.57E) | Miami, FL | 1d |
 | **Parsons** | [Software Engineer](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/Software-Engineer-TS_R190027) | Centreville, VA | 1d |
 | **QuidelOrtho** | [Informatics Solution Engineer](https://orthoclinical.wd1.myworkdayjobs.com/Search/job/US---Texas/Informatics-Solution-Engineer_R0017196) | Texas | 1d |
 | **United Airlines** | [Junior Full Stack Developer](https://careers.united.com/us/en/job/WHQ00027118) | Chicago, IL | 1d |
@@ -758,7 +756,7 @@ _+320 more not shown_
 | **Southern Farm Bureau Casualty Insurance…** | [Software Developer, Associate](https://recruiting2.ultipro.com/SOU1015SFBCI/JobBoard/25308240-204c-4c57-89bf-9a92df4b9d33/OpportunityDetail?opportunityId=27a95c75-d839-4734-810d-dae09bbb8237) | Little Rock, AR, Baton Rouge, LA +2 | 4d |
 | **Minth Group** | [AI Engineer - Embedded Enablement & Agentic AI](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&jobId=9202134238106_7&requisitionId=9202134238106_7) | Wixom, MI | 4d |
 
-_+348 more not shown_
+_+343 more not shown_
 
 <a id="newgrad-frontend"></a>
 
@@ -773,12 +771,12 @@ _+348 more not shown_
 | **IBM** | [Associate Applied AI Specialist - Front-End Development](https://careers.ibm.com/en_US/careers/JobDetail?jobId=150442) | Calgary, AB, Canada, Bedford, NS, Canada | 4d |
 | **TriNet** | [Associate Front-End Developer](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547) | Remote in USA, Atlanta, GA | 11d |
 | **TriNet** | [Associate Front-End Developer](https://go.vansh.nyc/25I) | Remote, Atlanta, GA | 11d |
-| **Oddball** | [Front End Accessibility Engineer](https://job-boards.greenhouse.io/oddball/jobs/8237487003) | Remote in USA | 12d |
+| **Oddball** | [Front End Accessibility Engineer](https://job-boards.greenhouse.io/oddball/jobs/8237487003) | Remote in USA | 13d |
 | **ProfileTree** | [Entry Level Web Developer (WordPress) - WordPress](https://profiletree.bamboohr.com/careers/92/) | Belfast, UK | 13d |
 | **Roblox** | [Frontend Software Engineer – Early Career](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | San Mateo, CA | 14d |
 | **Intel** | [Physical Design Engineer (Master's)](https://go.vansh.nyc/1Yw) | Santa Clara, CA | 19d |
-| **Aurex** | [Software Engineer I, Game UI and Backend Development](https://go.vansh.nyc/1XK) | Huntsville, AL | 20d |
-| **Persimmons.ai** | [New Grad: Silicon Design Engineer (AI-Driven)](https://go.vansh.nyc/1OG) | San Jose, CA | 27d |
+| **Aurex** | [Software Engineer I, Game UI and Backend Development](https://go.vansh.nyc/1XK) | Huntsville, AL | 21d |
+| **Persimmons.ai** | [New Grad: Silicon Design Engineer (AI-Driven)](https://go.vansh.nyc/1OG) | San Jose, CA | 28d |
 
 <a id="newgrad-data"></a>
 
@@ -793,9 +791,10 @@ _+348 more not shown_
 | **Treatspace** | [Associate Full-Stack Product Engineer - AI-Forward](https://go.vansh.nyc/2cF) | Pittsburgh, PA | 0d |
 | **Alstom** | [Engineering Data Analyst](https://jobsearch.alstom.com/job/Toronto-Engineering-Data-Analyst-ON/1469682233/?ats=successfactors) | Toronto, ON, Canada | 0d |
 | **Washington Nationals** | [Junior Analyst - Game Strategy](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=528ea71d-673a-4aae-af91-5817eace29ec) | Washington, DC | 0d |
-| **BAE Systems** | [Geographic Information System Technician 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307439) | Utah | 0d |
-| **General Atomics** | [Machine Learning Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877) | Poway, CA | 0d |
+| **BAE Systems** | [Geographic Information System Technician 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307439) | Utah | 1d |
+| **General Atomics** | [Machine Learning Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877) | Poway, CA | 1d |
 | **Bank of Montreal** | [Data Science Analyst New Grad - Audit AI & Analytics](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1) | Toronto, ON, Canada | 1d |
+| **Ohio State University** | [Research Administration Management Analyst - Cancer Trials](https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Research-Administration-Management-Analyst---Cancer-Trials_R164937-2) | Columbus, OH | 1d |
 | **Snap** | [Machine Learning Engineer](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/London-United-Kingdom/Machine-Learning-Engineer--Snapchat_R0047890) | London, UK | 1d |
 | **Wellmark** | [Data Wrangler](https://jobs.smartrecruiters.com/WellmarkInc/744000169171599) | Des Moines, IA | 1d |
 | **Southern Glazer's Wine & Spirits** | [NextGen OneTech Program - AI & Data](https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors) | Miami, FL | 1d |
@@ -813,10 +812,9 @@ _+348 more not shown_
 | **e2f** | [Audio Preference Evaluation Annotator - Swedish](https://e2finc.clearcompany.com/careers/jobs/155f1a02-a6fd-959d-fb17-002d9bf22737/apply) | Remote in USA | 1d |
 | **IBM** | [Research Scientist - AI foundations](https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303) | Cambridge, MA | 1d |
 | **NVIDIA** | [AI Research Scientist New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405) | Santa Clara, CA | 2d |
-| **Wash U** | [Data Analyst - Nephrology](https://wustl.wd1.myworkdayjobs.com/external/job/Remote/Data-Analyst--Part-Time-Remote----Nephrology_JR99270) | Remote in USA | 2d |
 | **Xylem** | [AI and Automation Solutions Analyst - Entry Level](https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250) | Clackamas County, OR, Vancouver, BC, Canada | 2d |
-| **Transdev** | [Data Analyst VIE](https://transdev.csod.com/ux/ats/careersite/1/requisition/10957/application?c=transdev) | Harrogate, UK | 2d |
-| **Domino's** | [Research Scientist - Experience Intelligence](https://jobs.smartrecruiters.com/Dominos/744000169020283) | Ann Arbor, MI | 2d |
+| **Transdev** | [Data Analyst VIE](https://transdev.csod.com/ux/ats/careersite/1/requisition/10957/application?c=transdev) | Harrogate, UK | 3d |
+| **Domino's** | [Research Scientist - Experience Intelligence](https://jobs.smartrecruiters.com/Dominos/744000169020283) | Ann Arbor, MI | 3d |
 | **Stats Perform** | [Soccer In-Ground Correspondent](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5074/application?c=statsperformacademy) | Stranraer, UK | 3d |
 | **Stats Perform** | [Soccer In-Ground Correspondent](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5349/application?c=statsperformacademy) | Dalbeattie, UK | 3d |
 | **Stats Perform** | [Soccer In-Ground Correspondent](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5394/application?c=statsperformacademy) | Wrexham, UK | 3d |
@@ -906,7 +904,7 @@ _+256 more not shown_
 | **Johns Hopkins Applied Physics Laboratory** | [New Grad: Quantum Software Engineer](https://go.vansh.nyc/1ZM) | Laurel, MD | 15d |
 | **Gauntlet Networks** | [Quant Developer – Early Career](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) | SF, LA +4 | 19d |
 | **FHLBank Chicago** | [Model Risk Analyst](https://fhlbc.wd1.myworkdayjobs.com/search/job/Chicago/Model-Risk-Analyst_R2600578) | Chicago, IL | 22d |
-| **NVIDIA** | [New Grad 2027: AI and Quant DevTech Engineer (Master's)](https://go.vansh.nyc/1S8) | Santa Clara, CA, New York, NY | 25d |
+| **NVIDIA** | [New Grad 2027: AI and Quant DevTech Engineer (Master's)](https://go.vansh.nyc/1S8) | Santa Clara, CA, New York, NY | 26d |
 | **Morgan Stanley** | [Quantitative Strategist Associate - ETF Desk](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---Associate--ETF-Desk-Quantitative-Strategist---New-York-_JR046962) | NYC | 28d |
 | **Ernst & Young** | [Junior Consultant - Enterprise Risk Quantification](https://careers.ey.com/ey/job/Montr%C3%A9al-Consultant%28e%29-junior-Mod%C3%A9lisation-quantitative%2C-Risque-et-Finance-Enterprise-Risk-Quantification-Qu%C3%A9b-H3A-0A8/1461955833/) | Montreal, QC, Canada | 29d |
 | **Ernst & Young** | [Staff Consultant - Multiple Teams](https://careers.ey.com/ey/job/Montr%C3%A9al-Staff-Consultant-Quantitative-Modeling%2C-Risk-&-Finance-Enterprise-Risk-Quantification-%28ERQ%29-Queb-H3A-0A8/1461955933/) | Montreal, QC, Canada | 29d |
@@ -918,7 +916,7 @@ _+256 more not shown_
 
 | Company | Role | Location | Age |
 |---|---|---|---|
-| **Infinite Computer Solutions** | [Junior Product Manager](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=59100) | Georgia | 0d |
+| **Infinite Computer Solutions** | [Junior Product Manager](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=59100) | Georgia | 1d |
 | **M&T Bank** | [Management Development Program - Consumer Deposit Products](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/XMLNAME-2027-Management-Development-Program---Consumer-Deposit-Products_R89226) | Buffalo, NY | 1d |
 | **NIKSUN** | [Junior Engineer, Product Management](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207477132141_4&requisitionId=9207477132141_4) | Princeton, NJ | 1d |
 | **Petmate** | [Associate Product Manager - Consumer Goods](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1) | Arlington, TX | 2d |
@@ -943,7 +941,7 @@ _+256 more not shown_
 | **Cheiron** | [Associate Product Manager - Technical](https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true) | Los Altos, CA | 14d |
 | **Hewlett Packard Enterprise** | [AIOps Product Manager Graduate](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/AIOps-Product-Manager-Graduate_1214043) | Sunnyvale, CA | 14d |
 | **Austin Capital Bank** | [Product Manager](https://austincapitalbank.applytojob.com/apply/TFRMWgN97t/Product-Manager) | Austin, TX | 14d |
-| **Celestica** | [Engineer Graduate Development Program - Program/Project Mgmt](https://careers.celestica.com/job/San-Jose-Engineer,-ProgramProject-Mgmt-Graduate-Development-Program-CA-95101/1457353633/?ats=successfactors) | San Jose, CA | 14d |
+| **Celestica** | [Engineer Graduate Development Program - Program/Project Mgmt](https://careers.celestica.com/job/San-Jose-Engineer,-ProgramProject-Mgmt-Graduate-Development-Program-CA-95101/1457353633/?ats=successfactors) | San Jose, CA | 15d |
 | **Onni Group** | [Innovation Analyst](https://onni.wd10.myworkdayjobs.com/Onni_External_Careers/job/Vancouver/Innovation-Analyst_R-102612) | Vancouver, BC, Canada | 15d |
 | **Kashi Clinical Laboratories** | [LIMS Product Manager](https://kashilab.bamboohr.com/careers/86/) | Portland, OR | 15d |
 | **Xtract One** | [Associate Product Manager](https://xtractone.bamboohr.com/careers/232/) | Fredericton, NB, Canada | 15d |
@@ -962,28 +960,30 @@ _+256 more not shown_
 
 | Company | Role | Location | Age |
 |---|---|---|---|
+| **Qualis** | [Early Career Electrical Design Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&jobId=9201050578101_98&requisitionId=9201050578101_98) | Huntsville, AL | 0d |
 | **Foxconn Industrial Internet** | [Debug Technician](https://foxconnwi.pinpointhq.com/en/postings/6ee58894-9c32-408a-9d4b-e848c85dd738?ats=pinpointhq) | Mt Pleasant, WI | 0d |
 | **Rocket Lab Corporation** | [Electrical Engineer 1](https://job-boards.greenhouse.io/rocketlab/jobs/8241866003) | Long Beach, CA | 0d |
-| **BAE Systems** | [Components Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304113) | Fort Wayne, IN | 0d |
-| **BAE Systems** | [Hardware Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304563) | Manchester, NH, Nashua, NH +1 | 0d |
-| **BAE Systems** | [Power Supply Test Engineer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304672) | Fort Wayne, IN | 0d |
-| **BAE Systems** | [Senior Engineer – Test](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304705) | Fort Wayne, IN | 0d |
-| **BAE Systems** | [Systems Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304823) | Nashua, NH | 0d |
-| **BAE Systems** | [Engineer 2 – Test](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305201) | Fort Wayne, IN | 0d |
-| **BAE Systems** | [Electrical Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305853) | Cedar Rapids, IA | 0d |
-| **BAE Systems** | [Product Test Engineer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306056) | Fort Wayne, IN | 0d |
-| **BAE Systems** | [Software Engineer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306693) | Manchester, NH, Nashua, NH +2 | 0d |
-| **BAE Systems** | [Software Engineer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307227) | United States | 0d |
-| **BAE Systems** | [Engineer 2 – Sw](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307735) | New Hampshire, Hudson, NH +1 | 0d |
-| **BAE Systems** | [Test Engineer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307669) | Fort Wayne, IN | 0d |
-| **General Atomics** | [Software Developer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236870) | Poway, CA | 0d |
-| **General Atomics** | [X-Ray Calibration Scientist](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240118) | Livermore, CA | 0d |
-| **General Atomics** | [PC Board Designer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240640) | United States | 0d |
-| **General Atomics** | [Electronics Test Technician 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5235992) | United States | 0d |
-| **General Atomics** | [Printed Circuit Board Designer 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5199679) | Poway, CA | 0d |
-| **General Atomics** | [Engineer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5229212) | Poway, CA | 0d |
-| **Bitdeer** | [Repair Technician](https://bitdeer.breezy.hr/p/a2675cc9c5d0/apply) | Rockdale, TX | 0d |
+| **BAE Systems** | [Components Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304113) | Fort Wayne, IN | 1d |
+| **BAE Systems** | [Hardware Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304563) | Manchester, NH, Nashua, NH +1 | 1d |
+| **BAE Systems** | [Power Supply Test Engineer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304672) | Fort Wayne, IN | 1d |
+| **BAE Systems** | [Senior Engineer – Test](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304705) | Fort Wayne, IN | 1d |
+| **BAE Systems** | [Systems Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304823) | Nashua, NH | 1d |
+| **BAE Systems** | [Engineer 2 – Test](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305201) | Fort Wayne, IN | 1d |
+| **BAE Systems** | [Electrical Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305853) | Cedar Rapids, IA | 1d |
+| **BAE Systems** | [Product Test Engineer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306056) | Fort Wayne, IN | 1d |
+| **BAE Systems** | [Software Engineer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306693) | Manchester, NH, Nashua, NH +2 | 1d |
+| **BAE Systems** | [Software Engineer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307227) | United States | 1d |
+| **BAE Systems** | [Engineer 2 – Sw](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307735) | New Hampshire, Hudson, NH +1 | 1d |
+| **BAE Systems** | [Test Engineer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307669) | Fort Wayne, IN | 1d |
+| **General Atomics** | [Software Developer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236870) | Poway, CA | 1d |
+| **General Atomics** | [X-Ray Calibration Scientist](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240118) | Livermore, CA | 1d |
+| **General Atomics** | [PC Board Designer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5240640) | United States | 1d |
+| **General Atomics** | [Electronics Test Technician 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5235992) | United States | 1d |
+| **General Atomics** | [Printed Circuit Board Designer 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5199679) | Poway, CA | 1d |
+| **General Atomics** | [Engineer 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5229212) | Poway, CA | 1d |
+| **Bitdeer** | [Repair Technician](https://bitdeer.breezy.hr/p/a2675cc9c5d0/apply) | Rockdale, TX | 1d |
 | **GlobalFoundries** | [CPU IP Design Engineer New Grad](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/CPU-IP-Design-Engineer--2027-New-College-Graduate-_JR-2604077) | Santa Clara, CA | 1d |
+| **Motorola Solutions** | [Embedded Software Engineer](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R71451) | Allen, TX | 1d |
 | **SpaceX** | [Embedded Software Engineer - Wireless, Starlink](https://boards.greenhouse.io/spacex/jobs/9001001002) | Palo Alto, CA | 1d |
 | **SpaceX** | [Embedded Software Engineer - Wireless](https://boards.greenhouse.io/spacex/jobs/9001002002) | Redmond, WA | 1d |
 | **Crown Equipment Corporation** | [Electronic Test Engineer](https://us-careers.crown.com/job/New-Bremen-Electronic-Test-Engineer-OH-45869/1460782400/?ats=successfactors) | New Bremen, OH | 1d |
@@ -1001,7 +1001,7 @@ _+256 more not shown_
 | **Leonardo DRS** | [Product Engineer](https://careers.leonardodrs.com/job/Dallas-Product-Engineer-TX-75243/1404212500/?ats=successfactors) | Dallas, TX | 1d |
 | **Leonardo DRS** | [Test Engineer 1 New Grad](https://careers.leonardodrs.com/job/Danbury-Test-Engineer-I-2027-New-Grad-Opportunity-CT-06810-8147/1458454500/?ats=successfactors) | Danbury, CT | 1d |
 | **New Eagle** | [Hardware Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b68190-d64b-4649-81ca-3ffb914ba1fe&jobId=619419298_1&requisitionId=619419298_1) | Ann Arbor, MI | 1d |
-| **ASRC Federal** | [Technician Apprentice](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33272) | Florida | 1d |
+| **ASRC Federal** | [Technician Apprentice](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33272) | Florida | 2d |
 | **Amentum** | [Component Lab Computer Engineer](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-IN-Crane/Job-Posting-Title-Component-Lab-Computer-Engineer_R0179234) | Crane, IN | 2d |
 | **Micron Technology** | [Engineer New Grad - Memory Innovation, Cmbu](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad--Engineer--Memory-Innovation--CMBU-_JR121172) | San Jose, CA, Folsom, CA | 2d |
 | **NIKSUN** | [Senior Engineer Product Platform Hardware](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207187390811_1&requisitionId=9207187390811_1) | Princeton, NJ | 2d |
@@ -1057,13 +1057,11 @@ _+256 more not shown_
 | **Lockheed Martin** | [Hardware Engineer Associate](https://lockheedmartin.eightfold.ai/careers/job/996477933319) | Hanover, MD | 4d |
 | **Lockheed Martin** | [Embedded Software Engineer Associate](https://lockheedmartin.eightfold.ai/careers/job/996478151819) | Grand Prairie, TX | 4d |
 | **Lockheed Martin** | [Systems Integration and Test Engineer](https://lockheedmartin.eightfold.ai/careers/job/996476323616) | Grand Prairie, TX | 4d |
-| **Lockheed Martin** | [Associate Systems Integration Engineer](https://lockheedmartin.eightfold.ai/careers/job/996477828960) | Grand Prairie, TX | 4d |
 | **Lockheed Martin** | [Systems Integration/Test Engineer](https://lockheedmartin.eightfold.ai/careers/job/996478385026) | Camden, AR | 4d |
 | **Lockheed Martin** | [Electrical Engineer Level 2](https://lockheedmartin.eightfold.ai/careers/job/996478263162) | Orlando, FL | 4d |
 | **Lockheed Martin** | [Software Engineer – Early Career - Space](https://lockheedmartin.eightfold.ai/careers/job/996477413305) | Huntsville, AL | 4d |
-| **Lockheed Martin** | [Electrical Engineer Early Career - RMS Core](https://lockheedmartin.eightfold.ai/careers/job/996477784508) | Owego, NY | 4d |
 
-_+234 more not shown_
+_+233 more not shown_
 
 <a id="newgrad-other"></a>
 
