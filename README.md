@@ -4,9 +4,9 @@
 
 **Every tech internship and new grad role from the top GitHub job lists, in one place.**
 
-![Open Roles](https://img.shields.io/badge/Open%20Roles-3968-brightgreen) ![Posted Today](https://img.shields.io/badge/Posted%20Today-119-orange) ![Companies](https://img.shields.io/badge/Companies-1534-blue) ![Stars](https://img.shields.io/github/stars/Corey-rp/job-feed-bot?style=flat&color=yellow)
+![Open Roles](https://img.shields.io/badge/Open%20Roles-3948-brightgreen) ![Posted Today](https://img.shields.io/badge/Posted%20Today-107-orange) ![Companies](https://img.shields.io/badge/Companies-1529-blue) ![Stars](https://img.shields.io/github/stars/Corey-rp/job-feed-bot?style=flat&color=yellow)
 
-_Last updated: Dec 31, 2026 09:04 UTC_
+_Last updated: Dec 31, 2026 17:10 UTC_
 
 </div>
 
@@ -24,9 +24,9 @@ The table updates automatically every 15 minutes and shows roles posted in the l
 
 ## Jump to
 
-**Internships:** [💻 Software Engineering (834)](#intern-swe) · [🎨 Front End (28)](#intern-frontend) · [🤖 Data / AI / ML (1273)](#intern-data) · [📈 Quant (37)](#intern-quant) · [📱 Product (102)](#intern-pm) · [🔧 Hardware (417)](#intern-hardware) · [🧩 Other (86)](#intern-other)
+**Internships:** [💻 Software Engineering (826)](#intern-swe) · [🎨 Front End (26)](#intern-frontend) · [🤖 Data / AI / ML (1268)](#intern-data) · [📈 Quant (37)](#intern-quant) · [📱 Product (102)](#intern-pm) · [🔧 Hardware (421)](#intern-hardware) · [🧩 Other (85)](#intern-other)
 
-**New Grads:** [💻 Software Engineering (436)](#newgrad-swe) · [🎨 Front End (13)](#newgrad-frontend) · [🤖 Data / AI / ML (351)](#newgrad-data) · [📈 Quant (14)](#newgrad-quant) · [📱 Product (37)](#newgrad-pm) · [🔧 Hardware (333)](#newgrad-hardware) · [🧩 Other (7)](#newgrad-other)
+**New Grads:** [💻 Software Engineering (434)](#newgrad-swe) · [🎨 Front End (13)](#newgrad-frontend) · [🤖 Data / AI / ML (345)](#newgrad-data) · [📈 Quant (14)](#newgrad-quant) · [📱 Product (37)](#newgrad-pm) · [🔧 Hardware (333)](#newgrad-hardware) · [🧩 Other (7)](#newgrad-other)
 
 ---
 
@@ -38,6 +38,7 @@ The table updates automatically every 15 minutes and shows roles posted in the l
 
 | Company | Role | Location | Age |
 |---|---|---|---|
+| **UBS** | [AI & Automation Intern](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) | Birmingham, MI | 0d |
 | **Qualitest** | [Software Development Intern](https://careers.quality-ai.com/job/Santa-Clara-Internship-%C2%A0Software-Development-Intern-CA-95054/62740044/?ats=successfactors) | Remote in USA | 0d |
 | **Qualitest** | [Software Development Intern](https://go.vansh.nyc/2dy) | Remote, United States | 0d |
 | **ROC** | [SDK Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bffbc02a-0a2a-4349-8940-5403dfad1135&jobId=9202055532357_1&requisitionId=9202055532357_1) | Denver, CO | 0d |
@@ -56,7 +57,7 @@ The table updates automatically every 15 minutes and shows roles posted in the l
 | **UVA Health** | [Undergraduate / Graduate Research Assistant Intern - VR/AR Developer](https://careers.uvahealth.org/us/en/job/R0089451) | Charlottesville, VA | 0d |
 | **Woven by Toyota** | [Software Engineer, Full Stack Intern](https://go.vansh.nyc/2ds) | Ann Arbor, MI | 0d |
 | **Rocket Lab Corporation** | [Information Systems Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) | Albuquerque, NM | 0d |
-| **DC Water** | [Engineering and Technical Services Planning Intern](https://go.vansh.nyc/2cZ) | Washington, DC | 0d |
+| **DC Water** | [Engineering and Technical Services Planning Intern](https://go.vansh.nyc/2cZ) | Washington, DC | 1d |
 | **Haemonetics** | [Software Development Intern - R&D](https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359) | Boston, MA | 1d |
 | **Haemonetics** | [Software Development Intern, R&D](https://go.vansh.nyc/2df) | Boston, MA | 1d |
 | **Haemonetics** | [DevOps Intern](https://go.vansh.nyc/2di) | Boston, MA | 1d |
@@ -72,13 +73,13 @@ The table updates automatically every 15 minutes and shows roles posted in the l
 | **Teradyne** | [Software Engineering Co-op](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA%29-MA/1461696400/?ats=successfactors) | North Reading, MA | 1d |
 | **PCL Construction** | [Software Developer Intern](https://go.vansh.nyc/2cD) | Edmonton, Canada | 1d |
 | **Sharp Electronics** | [AI & Automation Intern](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) | Montvale, NJ | 1d |
-| **RidgeTech Automation** | [Integrated Software Co-op](https://ridgetech.bamboohr.com/careers/112/) | Cambridge, ON, Canada | 1d |
-| **RidgeTech Automation** | [Integrated Software Co-op](https://go.vansh.nyc/2ct) | Cambridge, Canada | 1d |
-| **Co-operators** | [Systems Developer Intern - Digital Technology](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb) | Guelph, ON, Canada | 1d |
-| **Co-operators** | [Systems Developer Intern, Digital Technology](https://go.vansh.nyc/2cs) | Guelph, Canada | 1d |
-| **Woven** | [Software Engineer Intern - Tooling](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply) | Ann Arbor, MI | 1d |
-| **Woven by Toyota** | [Software Engineer Intern, Tooling](https://go.vansh.nyc/2cq) | Ann Arbor, MI | 1d |
-| **Jack Henry** | [AI Platform Support Engineer Intern](https://jackhenry.avature.net/careers/JobDetail/17712) | Allen, TX, Springfield, MO | 1d |
+| **RidgeTech Automation** | [Integrated Software Co-op](https://ridgetech.bamboohr.com/careers/112/) | Cambridge, ON, Canada | 2d |
+| **RidgeTech Automation** | [Integrated Software Co-op](https://go.vansh.nyc/2ct) | Cambridge, Canada | 2d |
+| **Co-operators** | [Systems Developer Intern - Digital Technology](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb) | Guelph, ON, Canada | 2d |
+| **Co-operators** | [Systems Developer Intern, Digital Technology](https://go.vansh.nyc/2cs) | Guelph, Canada | 2d |
+| **Woven** | [Software Engineer Intern - Tooling](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply) | Ann Arbor, MI | 2d |
+| **Woven by Toyota** | [Software Engineer Intern, Tooling](https://go.vansh.nyc/2cq) | Ann Arbor, MI | 2d |
+| **Jack Henry** | [AI Platform Support Engineer Intern](https://jackhenry.avature.net/careers/JobDetail/17712) | Allen, TX, Springfield, MO | 2d |
 | **Forj Medical** | [Software Engineer Intern - Summer 2027](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073) | Vadnais Heights, MN | 2d |
 | **Forj Medical** | [Design Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085) | St Paul, MN | 2d |
 | **Precision Strip** | [Software Developer Intern](https://go.vansh.nyc/2cP) | Minster, OH | 2d |
@@ -137,9 +138,8 @@ The table updates automatically every 15 minutes and shows roles posted in the l
 | **Trinzic** | [Software Application Developer Intern - Total Operational Weather Readiness-Sat…](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572) | Remote in USA, Silver Spring, MD | 3d |
 | **Trinzic** | [Software Application Developer Intern](https://go.vansh.nyc/2bC) | Remote, United States +1 | 3d |
 | **Trinzic** | [Software Application Developer Intern, GOES-R Series Satellites, Total Operatio…](https://go.vansh.nyc/2bD) | Remote, United States +1 | 3d |
-| **Trinzic** | [Software Application Developer Intern, Total Operational Weather Readiness-Sate…](https://go.vansh.nyc/2bT) | Remote, United States +1 | 3d |
 
-_+734 more not shown_
+_+726 more not shown_
 
 <a id="intern-frontend"></a>
 
@@ -148,16 +148,16 @@ _+734 more not shown_
 | Company | Role | Location | Age |
 |---|---|---|---|
 | **GlobalFoundries** | [Design Engineer Intern, CPU IP Engineering](https://go.vansh.nyc/2cv) | Santa Clara, CA | 2d |
-| **JPL** | [Interactive / Web Development Intern](https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027) | Harrisburg, PA | 4d |
+| **JPL** | [Interactive / Web Development Intern](https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027) | Harrisburg, PA | 5d |
 | **Autodesk** | [Software Engineer Intern - JavaScript, Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154045294) | Sheffield, UK | 5d |
-| **IBM** | [Applied AI Specialist Intern - Front-End Development](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056) | Bedford, NS, Canada | 5d |
+| **IBM** | [Applied AI Specialist Intern - Front-End Development](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056) | Bedford, NS, Canada | 6d |
 | **Pegasystems** | [UX Engineering Intern](https://go.vansh.nyc/296) | Waltham, MA | 7d |
 | **Pegasystems** | [UI Engineering Intern](https://go.vansh.nyc/291) | United States | 8d |
 | **Motorola Solutions** | [Front End Software Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544) | Glasgow, UK | 10d |
 | **Tesla** | [Software Engineer Intern - Vehicle UI Development](https://www.tesla.com/careers/search/job/283995) | Palo Alto, CA | 12d |
 | **Evolve Technology** | [Front-End Software Engineer Intern](https://apply.workable.com/evolv-technology/j/164E81E772/apply) | Waltham, MA | 12d |
 | **Forward Networks** | [UI Engineer Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) | Santa Clara, CA | 12d |
-| **Corsair** | [Junior Front-End Developer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) | Milpitas, CA | 12d |
+| **Corsair** | [Junior Front-End Developer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) | Milpitas, CA | 13d |
 | **Activision-Blizzard** | [UI Programming Intern](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423) | Québec City, QC, Canada | 13d |
 | **Corsair** | [Jr. Front-End Developer Intern](https://go.vansh.nyc/24p) | Milpitas, CA | 13d |
 | **Evolv Technologies** | [Front-End Software Engineering Intern](https://go.vansh.nyc/25n) | Waltham, MA | 13d |
@@ -165,7 +165,6 @@ _+734 more not shown_
 | **McGill University** | [Front-End Developer Intern](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Front-End-Student-RA_JR0000084345) | Québec City, QC, Canada | 14d |
 | **Oregon State University** | [Student Linux Foundation Vendor Firmware Service Web Developer Intern - CASS So…](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266) | Corvallis, OR | 14d |
 | **CohnReznick** | [Front-End Developer Intern](https://go.vansh.nyc/22p) 🇺🇸 | Austin, TX, Dallas, TX | 15d |
-| **Oregon State University** | [EECS Graduate Student Web Developer Intern](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/EECS-Graduate-Student-Web-Developer_JR0002215) | Corvallis, OR | 16d |
 | **Eulerity** | [Web Development Engineer Intern](https://go.vansh.nyc/1Yp) | New York, NY | 19d |
 | **Eulerity** | [Web Development Engineer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4735861006) | NYC | 19d |
 | **Activision-Blizzard** | [Summer Intern UI/UX Tech Design - UI/UX Tech Design](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) | Middleton, WI | 20d |
@@ -174,7 +173,6 @@ _+734 more not shown_
 | **University of Nevada, Reno** | [Junior Web Developer Intern - Student Worker](https://nshe.wd1.myworkdayjobs.com/UNR-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) | Reno, NV | 23d |
 | **Systems Planning and Analysis** | [UI/UX Software Intern](https://go.vansh.nyc/1U6) | Perry, UT | 24d |
 | **SK hynix memory solutions America Inc.** | [ECC Design Engineering Intern](https://go.vansh.nyc/1PL) | San Jose, CA | 28d |
-| **Microsoft** | [UX Engineer Intern](https://apply.careers.microsoft.com/careers/job/1970393557078228) | Redmond, WA | 29d |
 
 <a id="intern-data"></a>
 
@@ -182,6 +180,8 @@ _+734 more not shown_
 
 | Company | Role | Location | Age |
 |---|---|---|---|
+| **Microsoft** | [Research Intern, Azure Research - Systems](https://go.vansh.nyc/2dO) | Redmond, WA | 0d |
+| **Shamrock Trading** | [Analytics Engineer Intern](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) | Overland Park, KS | 0d |
 | **Microsoft** | [Research Intern - Large Language Model Foundations](https://apply.careers.microsoft.com/careers/job/1970393557168603) | Redmond, WA | 0d |
 | **WCIRB California** | [Data Research Intern - Data Analytics](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&jobId=9201289431485_1&requisitionId=9201289431485_1) | SF | 0d |
 | **WK Kellogg Co** | [Sales Planning Analyst Intern](https://jobs.wkkellogg.com/us/en/job/18385) | Battle Creek, MI | 0d |
@@ -214,22 +214,22 @@ _+734 more not shown_
 | **Dalio Family Office** | [IT Data Intern - Summer 2027](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004) | Westport, CT | 0d |
 | **Dalio Family Office** | [Data Intern](https://go.vansh.nyc/2dr) | Westport, CT | 0d |
 | **Astera Labs** | [MRP Data Analyst Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005) | San Jose, CA | 0d |
-| **Green Bay Packaging** | [Data Analytics Intern](https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5) | Green Bay, WI | 0d |
-| **PODS** | [IT Data Analytics & Application Integration Intern](https://go.vansh.nyc/2d7) | Clearwater, FL | 0d |
-| **DC Water** | [Summer Intern Project Management Information Systems Analyst](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) | Washington, DC | 0d |
-| **DC Water** | [GIS Intern - GIS](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) | Washington, DC | 0d |
-| **DC Water** | [Water Infrastructure Intern - Water Infrastructure](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405) | Washington, DC | 0d |
-| **DC Water** | [Project Management Information Systems Analyst Intern](https://go.vansh.nyc/2d4) | Washington, DC | 0d |
-| **DC Water** | [Engineering and Technical Services Planning Intern - Multiple Teams](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399) | Washington, DC | 0d |
-| **DC Water** | [Summer Intern - LFDC Inventory Data](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384) | Washington, DC | 0d |
-| **DC Water** | [Summer Intern - IT-Data and Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390) | Washington, DC | 0d |
-| **DC Water** | [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407) | Washington, DC | 0d |
-| **DC Water** | [Summer Intern - Innovation](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392) | Washington, DC | 0d |
-| **DC Water** | [Summer Intern - Pumping Data Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) | Washington, DC | 0d |
-| **DC Water** | [Summer Intern - Operations Asset Management](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) | Washington, DC | 0d |
-| **DC Water** | [Facilities Asset Data Analytics Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396) | Washington, DC | 0d |
-| **DC Water** | [LFDC Inventory Data Intern](https://go.vansh.nyc/2d0) | Washington, DC | 0d |
-| **DC Water** | [IT-Data and Analytics Intern](https://go.vansh.nyc/2d1) | Washington, DC | 0d |
+| **Green Bay Packaging** | [Data Analytics Intern](https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5) | Green Bay, WI | 1d |
+| **PODS** | [IT Data Analytics & Application Integration Intern](https://go.vansh.nyc/2d7) | Clearwater, FL | 1d |
+| **DC Water** | [Summer Intern Project Management Information Systems Analyst](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) | Washington, DC | 1d |
+| **DC Water** | [GIS Intern - GIS](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) | Washington, DC | 1d |
+| **DC Water** | [Water Infrastructure Intern - Water Infrastructure](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405) | Washington, DC | 1d |
+| **DC Water** | [Project Management Information Systems Analyst Intern](https://go.vansh.nyc/2d4) | Washington, DC | 1d |
+| **DC Water** | [Engineering and Technical Services Planning Intern - Multiple Teams](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399) | Washington, DC | 1d |
+| **DC Water** | [Summer Intern - LFDC Inventory Data](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384) | Washington, DC | 1d |
+| **DC Water** | [Summer Intern - IT-Data and Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390) | Washington, DC | 1d |
+| **DC Water** | [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407) | Washington, DC | 1d |
+| **DC Water** | [Summer Intern - Innovation](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392) | Washington, DC | 1d |
+| **DC Water** | [Summer Intern - Pumping Data Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) | Washington, DC | 1d |
+| **DC Water** | [Summer Intern - Operations Asset Management](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) | Washington, DC | 1d |
+| **DC Water** | [Facilities Asset Data Analytics Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396) | Washington, DC | 1d |
+| **DC Water** | [LFDC Inventory Data Intern](https://go.vansh.nyc/2d0) | Washington, DC | 1d |
+| **DC Water** | [IT-Data and Analytics Intern](https://go.vansh.nyc/2d1) | Washington, DC | 1d |
 | **State of Iowa** | [Engineering Data Analytics Intern](https://www.governmentjobs.com/careers/iowa/jobs/5593990-0) | Ames, IA | 1d |
 | **Analytical Mechanics Associates** | [Fellow](https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/MARVL--NXSS-Fellow_R-100905) | Hampton, VA | 1d |
 | **Bank of Montreal** | [Business Analyst Co-op Intern - Data and Change Management](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1) | Toronto, ON, Canada | 1d |
@@ -280,10 +280,8 @@ _+734 more not shown_
 | **Lactalis** | [Category Management & Insights Intern](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Category-Management-&-Insights-Intern-Summer-2027-8-months-Queb-J4G-2V2/1468422533/?ats=successfactors) | Longueuil, QC, Canada | 2d |
 | **Lactalis** | [Category Management and Data Analysis Intern - 8 months](https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Stagiaire-en-gestion-des-cat%C3%A9gories-et-analyse-de-donn%C3%A9es-%C3%89t%C3%A9-2027-(8-mois%29-Queb-J4G-2V2/1468422433/?ats=successfactors) | Longueuil, QC, Canada | 2d |
 | **Herschend** | [Insights & Analytics Intern](https://recruiting2.ultipro.com/HER1021HEFE/JobBoard/d687235c-cb19-4675-b75c-7c6a0b525916/OpportunityDetail?opportunityId=92c9c5cb-8d64-4ac7-8595-b8c89fa14312) | Peachtree Corners, GA | 2d |
-| **Microsoft** | [Research Intern - AI Frameworks](https://apply.careers.microsoft.com/careers/job/1970393557167996) | Redmond, WA | 2d |
-| **Knights of Columbus** | [Data Analytics & AI Intern](https://careers.kofc.org/job/New-Haven-Data,-Analytics-&-AI-Intern-CT-06510/1459800400/?ats=successfactors) | New Haven, CT | 2d |
 
-_+1173 more not shown_
+_+1168 more not shown_
 
 <a id="intern-quant"></a>
 
@@ -294,15 +292,15 @@ _+1173 more not shown_
 | **Engineers Gate** | [Quantitative Researcher Intern](https://job-boards.greenhouse.io/engineersgate/jobs/8521152) | NYC | 1d |
 | **ALTREN AI** | [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) | Santa Monica, CA | 2d |
 | **Bank of Montreal** | [Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2) | Toronto, ON, Canada | 2d |
-| **The Energy Authority** | [Energy Market Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1) | Bellevue, WA | 4d |
+| **The Energy Authority** | [Energy Market Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09dede8a-c0c9-4db8-a7e5-418d9ef9deb1&jobId=9202977653249_1&requisitionId=9202977653249_1) | Bellevue, WA | 5d |
 | **Deloitte** | [Analyst Intern - Financial Engineering & Modeling](https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors) | Toronto, ON, Canada | 5d |
 | **Los Angeles Capital** | [Global Trading Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30) | LA | 5d |
 | **Los Angeles Capital** | [Research Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201067495418_1&requisitionId=9201067495418_1) | LA | 5d |
-| **TowneBank** | [Enterprise Stress Testing Intern](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b3bdcc04-6a95-471d-ad17-4075c8cbe423) | Suffolk, VA | 5d |
+| **TowneBank** | [Enterprise Stress Testing Intern](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b3bdcc04-6a95-471d-ad17-4075c8cbe423) | Suffolk, VA | 6d |
 | **Point72** | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999284002) | London, UK, Paris, France +1 | 6d |
-| **Engelhart** | [Quantitative Research Intern](https://job-boards.greenhouse.io/engelhart/jobs/8267059) | Houston, TX | 7d |
-| **Qube Research & Technologies** | [Quantitative Research Intern](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | Houston, TX | 7d |
-| **Engelhart** | [Power & Gas Research Intern](https://job-boards.greenhouse.io/engelhart/jobs/8511545) | Houston, TX | 7d |
+| **Engelhart** | [Quantitative Research Intern](https://job-boards.greenhouse.io/engelhart/jobs/8267059) | Houston, TX | 8d |
+| **Qube Research & Technologies** | [Quantitative Research Intern](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | Houston, TX | 8d |
+| **Engelhart** | [Power & Gas Research Intern](https://job-boards.greenhouse.io/engelhart/jobs/8511545) | Houston, TX | 8d |
 | **Royal Bank of Canada** | [Quantitative Risk Intern - Group Risk Management](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404) | Toronto, ON, Canada | 10d |
 | **Royal Bank of Canada** | [Credit Modeling Intern - Credit Modeling & Methodology](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1) | Toronto, ON, Canada | 10d |
 | **Royal Bank of Canada** | [Credit Modeling & Methodology Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582) | Toronto, ON, Canada | 10d |
@@ -317,17 +315,17 @@ _+1173 more not shown_
 | **CDPQ** | [Quantitative Finance Intern](https://go.vansh.nyc/2aQ) | Montreal, Canada | 16d |
 | **Investment Company Institute** | [Statistical Research Intern](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) | Washington, DC | 16d |
 | **Scotiabank** | [Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering…](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE%29-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) | Toronto, ON, Canada | 16d |
-| **Point72** | [Macro Data Analyst Intern](https://boards.greenhouse.io/point72/jobs/8985097002) | London, UK | 16d |
+| **Point72** | [Macro Data Analyst Intern](https://boards.greenhouse.io/point72/jobs/8985097002) | London, UK | 17d |
 | **Mackenzie Investments** | [Global Macro Research Analyst Intern](https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false) | Ontario, Canada | 21d |
 | **Mackenzie Investments** | [Quantitative Developer Intern - Investment Management - Fixed Income Platform E…](https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false) | Ontario, Canada | 21d |
 | **Mackenzie Investments** | [Quantitative Developer Intern, Investment Management Fixed Income Platform Engi…](https://go.vansh.nyc/1Xq) | Canada | 21d |
 | **Viking Forest Products** | [Business Analytics Intern, Trading Operations](https://go.vansh.nyc/223) | Eden Prairie, MN | 22d |
-| **Kroll Bond Rating Agency** | [Quantitative Modeling Intern](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) | NYC | 22d |
+| **Kroll Bond Rating Agency** | [Quantitative Modeling Intern](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) | NYC | 23d |
 | **MerQube** | [Financial Engineering Intern](https://job-boards.greenhouse.io/merqube/jobs/4734604006) | NYC | 23d |
 | **Keyrock** | [DeFi Quantitative Research Intern - Digital Assets Market Making](https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true) | London, UK, Brussels, Belgium | 25d |
 | **Teza Technologies** | [Quantitative Research Intern](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true) | London, UK, Austin, TX +1 | 27d |
 | **Teza Technologies** | [Quantitative Research Intern](https://go.vansh.nyc/1SW) | Austin, TX | 27d |
-| **First Citizens BancShares** | [Model Risk/Validation Intern - Model Risk Management/Validation](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) | Raleigh, NC | 27d |
+| **First Citizens BancShares** | [Model Risk/Validation Intern - Model Risk Management/Validation](https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us) | Raleigh, NC | 28d |
 
 <a id="intern-pm"></a>
 
@@ -351,27 +349,27 @@ _+1173 more not shown_
 | **CLEAR** | [Product Intern - Travel](https://job-boards.greenhouse.io/clear/jobs/8507148) | NYC | 4d |
 | **CLEAR** | [Product Intern](https://job-boards.greenhouse.io/clear/jobs/8507034) | NYC | 4d |
 | **American Society of Anesthesiologists** | [Quality Summer Intern - Product Management](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf) | Schaumburg, IL | 4d |
-| **Boats Group** | [Product Manager Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) | Miami, FL | 4d |
-| **New York Power Authority** | [Product Development Intern](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) | White Plains, NY | 4d |
-| **St. Louis CITY SC** | [Product Management Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6) | St. Louis, MO | 4d |
+| **Boats Group** | [Product Manager Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af) | Miami, FL | 5d |
+| **New York Power Authority** | [Product Development Intern](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) | White Plains, NY | 5d |
+| **St. Louis CITY SC** | [Product Management Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6) | St. Louis, MO | 5d |
 | **Autodesk** | [Product Management Intern - Manufacturing](https://autodesk.eightfold.ai/careers/job/1443154162149) | Toronto, ON, Canada | 5d |
 | **BetaNXT** | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105) | NYC | 5d |
 | **Stellantis** | [Brands Student Program Intern - Jeep](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500) | Auburn Hills, MI, Remote in USA | 5d |
 | **Stellantis** | [North America Planning Student Program Intern - Feature Planning](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200) | Auburn Hills, MI, Remote in USA | 5d |
-| **IBM** | [Product Manager Co-op](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508) | Austin, TX, San Jose, CA +2 | 5d |
-| **IBM** | [Digital Product and Delivery Consultant Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | Toronto, ON, Canada | 5d |
-| **IBM** | [Product Manager Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509) | Austin, TX, San Jose, CA +2 | 5d |
-| **IBM** | [Product Management Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136426) | Yorktown Heights, NY | 5d |
-| **iA** | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1) | Binghamton, NY | 5d |
-| **LG Energy Solution Vertech** | [Product Management Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856277462_1&requisitionId=9201856277462_1) | Westborough, MA | 5d |
+| **IBM** | [Product Manager Co-op](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508) | Austin, TX, San Jose, CA +2 | 6d |
+| **IBM** | [Digital Product and Delivery Consultant Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | Toronto, ON, Canada | 6d |
+| **IBM** | [Product Manager Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509) | Austin, TX, San Jose, CA +2 | 6d |
+| **IBM** | [Product Management Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136426) | Yorktown Heights, NY | 6d |
+| **iA** | [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1) | Binghamton, NY | 6d |
+| **LG Energy Solution Vertech** | [Product Management Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856277462_1&requisitionId=9201856277462_1) | Westborough, MA | 6d |
 | **Amazon** | [Technical Product Manager Intern](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Vancouver, BC, Canada | 6d |
 | **Consumers Credit Union** | [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) | Lake Forest, IL | 7d |
 | **tarte cosmetics** | [Product Development Intern](https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply) | NYC | 7d |
-| **INNIO** | [Product Management Intern](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | Waukesha, WI | 7d |
+| **INNIO** | [Product Management Intern](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false) | Waukesha, WI | 8d |
 | **Pegasystems** | [Product Management Intern](https://go.vansh.nyc/293) | Waltham, MA | 8d |
 | **Adobe** | [GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510) | San Jose, CA | 8d |
 | **Henry Ford Health** | [Product Operations Intern - Government Products](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Remote in USA, Troy, MI | 9d |
-| **SharkNinja** | [Product Development Intern](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Needham, MA | 9d |
+| **SharkNinja** | [Product Development Intern](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | Needham, MA | 10d |
 | **Santander** | [Digital Product Management Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) | Boston, MA | 10d |
 | **Rubrik** | [Product Management Intern - Identity Resilience](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140) | Palo Alto, CA | 12d |
 | **Eulerity** | [AI-First Product Manager Intern](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | NYC | 12d |
@@ -402,7 +400,7 @@ _+1173 more not shown_
 | **Pinterest** | [Product Manager Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) | SF | 19d |
 | **DocuSign** | [Product Manager Intern, Abuse Protection](https://go.vansh.nyc/1YX) | San Francisco, CA | 19d |
 | **TikTok** | [AI Product Manager Intern](https://lifeattiktok.com/search/7717548092419442949) | San Jose, CA | 19d |
-| **Allianz** | [Digital Platforms Intern](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) | Richmond, VA | 19d |
+| **Allianz** | [Digital Platforms Intern](https://internal-careers.allianz.com/job/Richmond-Digital-Platforms-Intern-VA-23233/1460033333/?ats=successfactors) | Richmond, VA | 20d |
 | **Vontier** | [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) | Raleigh, NC | 20d |
 | **Lloyds Bank** | [Product and Partnerships Industrial Placement Intern](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Leeds-Wellington-Place/Product---Partnerships-Industrial-Placement---Leeds-_163483-1) | Cardiff, UK, Leeds, UK +3 | 20d |
 | **Lloyds Bank** | [Product & Partnerships Industrial Placement Intern](https://lbg.wd3.myworkdayjobs.com/Undergraduate_careers/job/Cardiff-John-Street/Product---Partnerships-Industrial-Placement---Cardiff-_163479-1) | Cardiff, UK | 20d |
@@ -444,6 +442,9 @@ _+2 more not shown_
 
 | Company | Role | Location | Age |
 |---|---|---|---|
+| **CNH Industrial** | [Firmware Software Intern](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) | Oak Brook, IL | 0d |
+| **CNH Industrial** | [Geomatics Engineer Intern](https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors) | Calgary, AB, Canada | 0d |
+| **Teradyne** | [Design Engineer Co-op](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA%29-MA/1462022500/?ats=successfactors) | North Reading, MA | 0d |
 | **Nuro** | [Embedded Software Engineer Intern](https://nuro.ai/careersitem?gh_jid=8470421) | Mountain View, CA | 0d |
 | **Tesla** | [Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain](https://www.tesla.com/careers/search/job/292731) | Palo Alto, CA, Fremont, CA | 0d |
 | **Idaho National Laboratory** | [Embedded Software Engineer Intern](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2517) | Idaho Falls, ID | 0d |
@@ -458,9 +459,9 @@ _+2 more not shown_
 | **L3Harris Technologies** | [Software Engineering Intern](https://jobs.l3harris.com/job/Lynchburg-Software-Engineering-Intern-VA-24501-6952/1413299200/?ats=successfactors) | Lynchburg, VA | 1d |
 | **SAIC** | [Junior Embedded Software Engineer Intern](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251) | Panama City Beach, FL | 1d |
 | **Redwire** | [Simulation Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a28aa5fbd24e59) | Denver, CO | 1d |
-| **Woven** | [Software Engineer Intern - Embedded](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply) | Palo Alto, CA, Ann Arbor, MI | 1d |
-| **Woven by Toyota** | [Software Engineer Intern, Embedded](https://go.vansh.nyc/2cr) | Palo Alto, CA, Ann Arbor, MI | 1d |
-| **Magma Space** | [Embedded Software Engineering Intern](https://go.vansh.nyc/2co) | Washington, DC | 1d |
+| **Woven** | [Software Engineer Intern - Embedded](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply) | Palo Alto, CA, Ann Arbor, MI | 2d |
+| **Woven by Toyota** | [Software Engineer Intern, Embedded](https://go.vansh.nyc/2cr) | Palo Alto, CA, Ann Arbor, MI | 2d |
+| **Magma Space** | [Embedded Software Engineering Intern](https://go.vansh.nyc/2co) | Washington, DC | 2d |
 | **Redwire** | [Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f) | Centennial, CO | 2d |
 | **BAE Systems** | [Software Engineer 2 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469) | Wayne, NJ | 2d |
 | **BAE Systems** | [Technical Intern 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222) | United States | 2d |
@@ -483,8 +484,8 @@ _+2 more not shown_
 | **Doosan** | [Embedded Software Engineer Intern](https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors) | Bismarck, ND, Fargo, ND | 2d |
 | **Leonardo DRS** | [Embedded Software Engineer Intern](https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors) | Goleta, CA | 2d |
 | **Ingersoll Rand** | [Power Tools and Lifting Engineering Intern](https://careers.irco.com/job/Hampton-PTL-Engineering-Intern-2027-NJ-08827/1428129900/?ats=successfactors) | Hampton, NJ | 2d |
-| **KiddeFenwal** | [Embedded Software Engineering Co-op Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44) | Ashland, MA | 2d |
-| **Spectral AI** | [Hardware Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6) | Dallas, TX | 2d |
+| **KiddeFenwal** | [Embedded Software Engineering Co-op Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44) | Ashland, MA | 3d |
+| **Spectral AI** | [Hardware Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6) | Dallas, TX | 3d |
 | **ASRC Federal** | [Electronics Technician Intern](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276) | Michigan | 3d |
 | **Teledyne** | [College Intern - Technical](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433) | Woodridge, IL | 3d |
 | **HORIBA** | [Technical Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1) | United States | 3d |
@@ -493,59 +494,56 @@ _+2 more not shown_
 | **Data Device Corporation** | [Software Engineer Intern - Software](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply) | Poway, CA | 4d |
 | **Data Device Corporation** | [Electrical Engineer Intern](https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply) | Poway, CA | 4d |
 | **Brewer Science** | [Electro-Mechanical Systems Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91) | Strafford, MO | 4d |
-| **STMicroelectronics** | [Preamp Validation Engineer Intern - Lab Validation & Characterization Engineeri…](https://stmicroelectronics.eightfold.ai/careers/job/563637173423968) | Santa Clara, CA | 4d |
-| **STMicroelectronics** | [Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer](https://stmicroelectronics.eightfold.ai/careers/job/563637173607734) | Santa Clara, CA | 4d |
-| **STMicroelectronics** | [Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer](https://go.vansh.nyc/2aL) | Santa Clara, CA | 4d |
-| **STMicroelectronics** | [ASIC Design Verification Intern - Mixed Verification Engineering](https://stmicroelectronics.eightfold.ai/careers/job/563637173661821) | Coppell, TX | 4d |
-| **STMicroelectronics** | [ASIC Design Verification Intern, Mixed Verification Engineering](https://go.vansh.nyc/2aK) | Coppell, TX | 4d |
-| **STMicroelectronics** | [Embedded Software Development Intern - Audio DSP Platform, Embedded Software De…](https://stmicroelectronics.eightfold.ai/careers/job/563637171891598) | Carmel, IN | 4d |
-| **STMicroelectronics** | [Software Algorithm/Embedded Intern - Algorithm Developer Engineer](https://stmicroelectronics.eightfold.ai/careers/job/563637173723239) | Santa Clara, CA | 4d |
-| **STMicroelectronics** | [Embedded Software Development Intern, Audio DSP Platform, Embedded Software Des…](https://go.vansh.nyc/2aI) | Carmel, IN | 4d |
-| **STMicroelectronics** | [Software Algorithm/Embedded Intern, Algorithm Developer Engineer](https://go.vansh.nyc/2aJ) | Santa Clara, CA | 4d |
-| **STMicroelectronics** | [Hardware and Software Design Intern - Lab Validation & Characterization Enginee…](https://stmicroelectronics.eightfold.ai/careers/job/563637173723228) | Santa Clara, CA | 4d |
-| **STMicroelectronics** | [Software Algorithm Embedded Intern - Algorithm Development Engineering](https://stmicroelectronics.eightfold.ai/careers/job/563637173723238) | Santa Clara, CA | 4d |
-| **STMicroelectronics** | [Embedded Software Sensor Algorithm Intern - Algorithm Developer Engineer](https://stmicroelectronics.eightfold.ai/careers/job/563637173723240) | Santa Clara, CA | 4d |
-| **STMicroelectronics** | [Software Algorithm Embedded Intern, Algorithm Development Engineering](https://go.vansh.nyc/2aG) | Santa Clara, CA | 4d |
-| **STMicroelectronics** | [Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer](https://go.vansh.nyc/2aH) | Santa Clara, CA | 4d |
-| **STMicroelectronics** | [Product Validation Long Distance Ranging Intern - Validation & Characterization…](https://stmicroelectronics.eightfold.ai/careers/job/563637173821376) | Edinburgh, UK | 4d |
-| **STMicroelectronics** | [Product Validation AI Engineering Intern - Validation & Characterization Engine…](https://stmicroelectronics.eightfold.ai/careers/job/563637173820266) | Edinburgh, UK | 4d |
-| **STMicroelectronics** | [Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation E…](https://stmicroelectronics.eightfold.ai/careers/job/563637173820798) | Edinburgh, UK | 4d |
-| **STMicroelectronics** | [Metasurface Spectrometer Proof of Concept Intern - Techno Character. & Modeling](https://stmicroelectronics.eightfold.ai/careers/job/563637173820470) | Edinburgh, UK | 4d |
-| **TetraMem** | [Hardware Analog Intern](https://tetramem.clearcompany.com/careers/jobs/24e6e7ca-480f-1c3f-9155-9be186ad16d1/apply) | San Jose, CA | 4d |
-| **TetraMem** | [Digital Hardware Intern](https://tetramem.clearcompany.com/careers/jobs/6e0366f9-460f-0ce8-5e12-11e93d13b466/apply) | San Jose, CA | 4d |
-| **Design Ready Controls** | [Test and Automation Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b) | Brooklyn Park, MN | 4d |
-| **Teradyne** | [Mixed-Signal and Analog Circuit Design Engineer Intern](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA%29-CA-91301/1456052600/?ats=successfactors) | Agoura Hills, CA | 4d |
-| **Teradyne** | [Test Engineer Co-op](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA%29-MA/1454985300/?ats=successfactors) | North Reading, MA | 4d |
-| **Rocketdyne** | [Electrical Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371) | Mason, OH | 4d |
-| **Palomar Products** | [Hardware Engineering Intern](https://palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite) | Rancho Santa Margarita, CA | 4d |
-| **QinetiQ** | [Embedded Software Engineer Apprentice](https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Apprentice-(Level-6%29-UKI-2027-Engl/1466755133/?ats=successfactors) | Malvern, UK | 4d |
-| **Liebherr** | [Software Development Intern](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors) | Newport News, VA | 4d |
-| **Ayar Labs** | [Photonics Design Intern - Multiphysics Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b1789e972004) | San Jose, CA | 4d |
-| **Ayar Labs** | [Semiconductor Laser Modeling and Characterization Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b165bd2e12e1) | San Jose, CA | 4d |
-| **Ayar Labs** | [Photonics Design Intern - Advanced Filter Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b174c1a41e2a) | San Jose, CA | 4d |
-| **Ayar Labs** | [Experimentalist Intern - Lasers and Opto-electronic System](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b16d4967169e) | San Jose, CA | 4d |
-| **Ayar Labs** | [Photonic Device Design Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b17fd72122cb) | San Jose, CA | 4d |
-| **Ayar Labs** | [Optical Packaging Intern - Optical Validation & Statistical Analysis](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa1ccddd201a1d5f1ce793685) | San Jose, CA | 4d |
-| **MACOM** | [Acoustic Wave Device Modeling and Design Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3684/application?c=macomtech) | Lowell, MA | 4d |
-| **MACOM** | [Digital Circuit Design Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3699/application?c=macomtech) | Newport Beach, CA | 4d |
-| **MACOM** | [Radio Frequency Product Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3759/application?c=macomtech) | Morrisville, NC | 4d |
-| **MACOM** | [Device Integration Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3735/application?c=macomtech) | Lowell, MA | 4d |
-| **MACOM** | [Semiconductor Process & Device Failure Analysis Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3780/application?c=macomtech) | Durham, NC | 4d |
-| **MACOM** | [Device Integration Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3756/application?c=macomtech) | Lowell, MA | 4d |
-| **MACOM** | [IC Design Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3688/application?c=macomtech) | Milpitas, CA | 4d |
-| **MACOM** | [Signal Integrity Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3799/application?c=macomtech) | Newport Beach, CA | 4d |
-| **MACOM** | [Reliability Engineering Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3682/application?c=macomtech) | Lowell, MA | 4d |
-| **MACOM** | [Design Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3701/application?c=macomtech) | Newport Beach, CA | 4d |
-| **MACOM** | [GaN Device Characterization & Modeling Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3695/application?c=macomtech) | Lowell, MA | 4d |
-| **MACOM** | [RF Electrical Engineer Diode Product Engineering Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3680/application?c=macomtech) | Lowell, MA | 4d |
-| **MACOM** | [Radio Frequency Product Engineering Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3683/application?c=macomtech) | Lowell, MA | 4d |
-| **MACOM** | [Product Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3696/application?c=macomtech) | Newport Beach, CA | 4d |
-| **MACOM** | [Hardware Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3787/application?c=macomtech) | Newport Beach, CA | 4d |
-| **MACOM** | [Engineering Technician Co-op](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3924/application?c=macomtech) | Lowell, MA | 4d |
-| **MACOM** | [Microwave and RF IC Design Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3957/application?c=macomtech) | Lowell, MA | 4d |
-| **Huntington Ingalls Industries** | [Engineering Intern](https://jobs.hii-tsd.com/job/Syracuse,-NY-Engineering-Intern-New/1428177600/?ats=successfactors) | Syracuse, NY | 4d |
+| **STMicroelectronics** | [Preamp Validation Engineer Intern - Lab Validation & Characterization Engineeri…](https://stmicroelectronics.eightfold.ai/careers/job/563637173423968) | Santa Clara, CA | 5d |
+| **STMicroelectronics** | [Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer](https://stmicroelectronics.eightfold.ai/careers/job/563637173607734) | Santa Clara, CA | 5d |
+| **STMicroelectronics** | [Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer](https://go.vansh.nyc/2aL) | Santa Clara, CA | 5d |
+| **STMicroelectronics** | [ASIC Design Verification Intern - Mixed Verification Engineering](https://stmicroelectronics.eightfold.ai/careers/job/563637173661821) | Coppell, TX | 5d |
+| **STMicroelectronics** | [ASIC Design Verification Intern, Mixed Verification Engineering](https://go.vansh.nyc/2aK) | Coppell, TX | 5d |
+| **STMicroelectronics** | [Embedded Software Development Intern - Audio DSP Platform, Embedded Software De…](https://stmicroelectronics.eightfold.ai/careers/job/563637171891598) | Carmel, IN | 5d |
+| **STMicroelectronics** | [Software Algorithm/Embedded Intern - Algorithm Developer Engineer](https://stmicroelectronics.eightfold.ai/careers/job/563637173723239) | Santa Clara, CA | 5d |
+| **STMicroelectronics** | [Embedded Software Development Intern, Audio DSP Platform, Embedded Software Des…](https://go.vansh.nyc/2aI) | Carmel, IN | 5d |
+| **STMicroelectronics** | [Software Algorithm/Embedded Intern, Algorithm Developer Engineer](https://go.vansh.nyc/2aJ) | Santa Clara, CA | 5d |
+| **STMicroelectronics** | [Hardware and Software Design Intern - Lab Validation & Characterization Enginee…](https://stmicroelectronics.eightfold.ai/careers/job/563637173723228) | Santa Clara, CA | 5d |
+| **STMicroelectronics** | [Software Algorithm Embedded Intern - Algorithm Development Engineering](https://stmicroelectronics.eightfold.ai/careers/job/563637173723238) | Santa Clara, CA | 5d |
+| **STMicroelectronics** | [Embedded Software Sensor Algorithm Intern - Algorithm Developer Engineer](https://stmicroelectronics.eightfold.ai/careers/job/563637173723240) | Santa Clara, CA | 5d |
+| **STMicroelectronics** | [Software Algorithm Embedded Intern, Algorithm Development Engineering](https://go.vansh.nyc/2aG) | Santa Clara, CA | 5d |
+| **STMicroelectronics** | [Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer](https://go.vansh.nyc/2aH) | Santa Clara, CA | 5d |
+| **STMicroelectronics** | [Product Validation Long Distance Ranging Intern - Validation & Characterization…](https://stmicroelectronics.eightfold.ai/careers/job/563637173821376) | Edinburgh, UK | 5d |
+| **STMicroelectronics** | [Product Validation AI Engineering Intern - Validation & Characterization Engine…](https://stmicroelectronics.eightfold.ai/careers/job/563637173820266) | Edinburgh, UK | 5d |
+| **STMicroelectronics** | [Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation E…](https://stmicroelectronics.eightfold.ai/careers/job/563637173820798) | Edinburgh, UK | 5d |
+| **STMicroelectronics** | [Metasurface Spectrometer Proof of Concept Intern - Techno Character. & Modeling](https://stmicroelectronics.eightfold.ai/careers/job/563637173820470) | Edinburgh, UK | 5d |
+| **TetraMem** | [Hardware Analog Intern](https://tetramem.clearcompany.com/careers/jobs/24e6e7ca-480f-1c3f-9155-9be186ad16d1/apply) | San Jose, CA | 5d |
+| **TetraMem** | [Digital Hardware Intern](https://tetramem.clearcompany.com/careers/jobs/6e0366f9-460f-0ce8-5e12-11e93d13b466/apply) | San Jose, CA | 5d |
+| **Design Ready Controls** | [Test and Automation Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b) | Brooklyn Park, MN | 5d |
+| **Teradyne** | [Mixed-Signal and Analog Circuit Design Engineer Intern](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA%29-CA-91301/1456052600/?ats=successfactors) | Agoura Hills, CA | 5d |
+| **Teradyne** | [Test Engineer Co-op](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA%29-MA/1454985300/?ats=successfactors) | North Reading, MA | 5d |
+| **Rocketdyne** | [Electrical Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371) | Mason, OH | 5d |
+| **Palomar Products** | [Hardware Engineering Intern](https://palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite) | Rancho Santa Margarita, CA | 5d |
+| **QinetiQ** | [Embedded Software Engineer Apprentice](https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Apprentice-(Level-6%29-UKI-2027-Engl/1466755133/?ats=successfactors) | Malvern, UK | 5d |
+| **Liebherr** | [Software Development Intern](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors) | Newport News, VA | 5d |
+| **Ayar Labs** | [Photonics Design Intern - Multiphysics Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b1789e972004) | San Jose, CA | 5d |
+| **Ayar Labs** | [Semiconductor Laser Modeling and Characterization Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b165bd2e12e1) | San Jose, CA | 5d |
+| **Ayar Labs** | [Photonics Design Intern - Advanced Filter Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b174c1a41e2a) | San Jose, CA | 5d |
+| **Ayar Labs** | [Experimentalist Intern - Lasers and Opto-electronic System](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b16d4967169e) | San Jose, CA | 5d |
+| **Ayar Labs** | [Photonic Device Design Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b17fd72122cb) | San Jose, CA | 5d |
+| **Ayar Labs** | [Optical Packaging Intern - Optical Validation & Statistical Analysis](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa1ccddd201a1d5f1ce793685) | San Jose, CA | 5d |
+| **MACOM** | [Acoustic Wave Device Modeling and Design Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3684/application?c=macomtech) | Lowell, MA | 5d |
+| **MACOM** | [Digital Circuit Design Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3699/application?c=macomtech) | Newport Beach, CA | 5d |
+| **MACOM** | [Radio Frequency Product Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3759/application?c=macomtech) | Morrisville, NC | 5d |
+| **MACOM** | [Device Integration Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3735/application?c=macomtech) | Lowell, MA | 5d |
+| **MACOM** | [Semiconductor Process & Device Failure Analysis Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3780/application?c=macomtech) | Durham, NC | 5d |
+| **MACOM** | [Device Integration Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3756/application?c=macomtech) | Lowell, MA | 5d |
+| **MACOM** | [IC Design Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3688/application?c=macomtech) | Milpitas, CA | 5d |
+| **MACOM** | [Signal Integrity Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3799/application?c=macomtech) | Newport Beach, CA | 5d |
+| **MACOM** | [Reliability Engineering Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3682/application?c=macomtech) | Lowell, MA | 5d |
+| **MACOM** | [Design Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3701/application?c=macomtech) | Newport Beach, CA | 5d |
+| **MACOM** | [GaN Device Characterization & Modeling Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3695/application?c=macomtech) | Lowell, MA | 5d |
+| **MACOM** | [RF Electrical Engineer Diode Product Engineering Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3680/application?c=macomtech) | Lowell, MA | 5d |
+| **MACOM** | [Radio Frequency Product Engineering Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3683/application?c=macomtech) | Lowell, MA | 5d |
+| **MACOM** | [Product Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3696/application?c=macomtech) | Newport Beach, CA | 5d |
+| **MACOM** | [Hardware Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3787/application?c=macomtech) | Newport Beach, CA | 5d |
 
-_+317 more not shown_
+_+321 more not shown_
 
 <a id="intern-other"></a>
 
@@ -555,7 +553,7 @@ _+317 more not shown_
 |---|---|---|---|
 | **Brown & Brown Insurance** | [Technology Solutions Intern](https://go.vansh.nyc/2dE) | Plano, TX | 0d |
 | **Rocket Lab** | [Information Systems Intern](https://go.vansh.nyc/2dj) | Albuquerque, NM | 0d |
-| **DC Water** | [Innovation Intern](https://go.vansh.nyc/2d3) | Washington, DC | 0d |
+| **DC Water** | [Innovation Intern](https://go.vansh.nyc/2d3) | Washington, DC | 1d |
 | **DC Water** | [GeoAI Infrastructure Resilience Intern](https://go.vansh.nyc/2dc) | Washington, DC | 1d |
 | **Turner & Townsend** | [Digital Co-op](https://go.vansh.nyc/2cw) | Toronto, Canada | 1d |
 | **American Homes 4 Rent** | [Identity and Access Management (IAM) Intern](https://go.vansh.nyc/2db) | Las Vegas, NV | 2d |
@@ -566,10 +564,11 @@ _+317 more not shown_
 | **ARC Resources** | [Enablement and Reporting Intern](https://go.vansh.nyc/2bt) | Calgary, Canada | 2d |
 | **CareSource** | [IT Encounter Modernization and Automation Intern](https://go.vansh.nyc/2bs) | Remote, United States | 3d |
 | **CrowdStrike** | [Threat Intelligence Launch Intern](https://go.vansh.nyc/2b5) | Arlington, VA | 4d |
-| **ENGIE** | [Application Development Intern, Grid Scale Renewables GIS](https://go.vansh.nyc/2ba) | Houston, TX | 4d |
-| **PSEG** | [IT Intern, EAPS Integration](https://go.vansh.nyc/2aY) | United States | 5d |
+| **ENGIE** | [Application Development Intern, Grid Scale Renewables GIS](https://go.vansh.nyc/2ba) | Houston, TX | 5d |
+| **Southern First Bank** | [Development/Programming Intern](https://go.vansh.nyc/29h) | Greenville, SC | 6d |
+| **PSEG** | [IT Intern, EAPS Integration](https://go.vansh.nyc/2aY) | United States | 6d |
 | **Public Service Enterprise Group** | [IT Intern, EAPS Integration](https://go.vansh.nyc/28X) | Newark, NJ | 6d |
-| **Summit Credit Union** | [Information Secruity Internship](https://go.vansh.nyc/29D) | Cottage Grove, WI | 6d |
+| **Summit Credit Union** | [Information Secruity Internship](https://go.vansh.nyc/29D) | Cottage Grove, WI | 7d |
 | **Trinity** | [Information Risk Management Intern](https://go.vansh.nyc/29y) | Dallas, TX | 7d |
 | **Cummins** | [Information Technology Intern](https://go.vansh.nyc/28R) | Columbus, IN | 7d |
 | **General Dynamics Information Technology** | [Technical Intern](https://go.vansh.nyc/281) 🇺🇸 | Falls Church, VA | 8d |
@@ -579,11 +578,11 @@ _+317 more not shown_
 | **WPS** | [Applications Integration Intern](https://go.vansh.nyc/27L) | Boise, ID | 9d |
 | **Taleo Social Sourcing** | [Computational Design Intern](https://go.vansh.nyc/26W) | Omaha, NE | 10d |
 | **T-Mobile** | [CSOC Intern](https://go.vansh.nyc/27m) | Bellevue, WA, Overland Park, KS +1 | 11d |
-| **SPX Technologies** | [IT Intern](https://go.vansh.nyc/26t) | Brentwood, MO | 11d |
+| **SPX Technologies** | [IT Intern](https://go.vansh.nyc/26t) | Brentwood, MO | 12d |
 | **Learfield** | [Partner Intelligence Intern](https://go.vansh.nyc/25f) | Dallas, TX | 13d |
 | **Lockheed Martin** | [College Student Technical Intern](https://go.vansh.nyc/26C) 🇺🇸 | Manassas, VA | 13d |
 | **Synopsys** | [Simulation and Analysis Design Intern](https://go.vansh.nyc/23P) | Canonsburg, PA | 13d |
-| **the South Dakota State Government** | [Informatics Intern](https://go.vansh.nyc/24U) | Pierre, SD | 13d |
+| **the South Dakota State Government** | [Informatics Intern](https://go.vansh.nyc/24U) | Pierre, SD | 14d |
 | **Lockheed Martin** | [Technical College Student Intern](https://go.vansh.nyc/25t) | Jupiter, FL | 14d |
 | **Humana** | [Supply Chain & Business Intelligence Intern](https://go.vansh.nyc/24c) | United States | 14d |
 | **Idaho National Laboratory** | [Automated Spectrum Test System Development (ASPECT 2.0) Intern](https://go.vansh.nyc/25j) | Idaho Falls, ID | 14d |
@@ -594,7 +593,7 @@ _+317 more not shown_
 | **Port Authority NY NJ** | [Strategic Analysis & Forecasting Intern](https://go.vansh.nyc/23m) | New York, NY | 14d |
 | **Lanteris Space** | [V&V Infrastructure Intern](https://go.vansh.nyc/24G) 🇺🇸 | San Jose, CA | 14d |
 | **Corcept Therapeutics** | [Biostatistics Intern](https://go.vansh.nyc/22v) | Redwood City, CA | 15d |
-| **TKFC LC** | [BI Intern](https://go.vansh.nyc/22n) | St. Louis, MO | 15d |
+| **TKFC LC** | [BI Intern](https://go.vansh.nyc/22n) | St. Louis, MO | 16d |
 | **Ericsson** | [Verification Intern](https://go.vansh.nyc/21e) | Austin, TX | 16d |
 | **Foot Locker** | [Technology Intern, Merchandising](https://go.vansh.nyc/20o) | New York, NY | 16d |
 | **Foot Locker** | [GenAI & Automation Intern](https://go.vansh.nyc/20n) | New York, NY | 16d |
@@ -609,8 +608,8 @@ _+317 more not shown_
 | **Bosch** | [A.I. Integration Intern](https://go.vansh.nyc/1X8) | Albion, IN | 20d |
 | **The Clearing House** | [Identity and Access Management Intern](https://go.vansh.nyc/1Y8) | New York, NY | 20d |
 | **State of North Carolina** | [From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal…](https://go.vansh.nyc/1X1) | United States | 20d |
-| **Port Authority NY NJ** | [Regional Planning Intern](https://go.vansh.nyc/1WX) | New York, NY | 20d |
-| **iCapital Network** | [Post-Investments Technology Intern](https://go.vansh.nyc/1VQ) | New York, NY | 21d |
+| **Port Authority NY NJ** | [Regional Planning Intern](https://go.vansh.nyc/1WX) | New York, NY | 21d |
+| **iCapital Network** | [Post-Investments Technology Intern](https://go.vansh.nyc/1VQ) | New York, NY | 22d |
 | **Marvell** | [Digital IC Design Co-op](https://go.vansh.nyc/2dH) | Ottawa, Canada | 22d |
 | **Skyworks** | [Validation Automation Intern](https://go.vansh.nyc/1Xv) | Hillsboro, OR | 22d |
 | **Synopsys** | [DME Intern](https://go.vansh.nyc/1Vx) | Exton, PA | 22d |
@@ -621,15 +620,15 @@ _+317 more not shown_
 | **Philo Labs** | [Member of Technical Staff Intern](https://go.vansh.nyc/22x) | San Francisco, CA | 23d |
 | **iCapital Network** | [Platform Infrastructure Intern](https://go.vansh.nyc/1Ua) | New York, NY | 23d |
 | **Firefly Aerospace** | [Guidance, Navigation, & Controls (GNC) Intern](https://go.vansh.nyc/1Vp) 🇺🇸 | Cedar Park, TX | 23d |
-| **State of North Carolina** | [Application Development Intern](https://go.vansh.nyc/1U9) | United States | 23d |
+| **State of North Carolina** | [Application Development Intern](https://go.vansh.nyc/1U9) | United States | 24d |
 | **RGA Reinsurance Company** | [Global Technology Intern](https://go.vansh.nyc/1Tr) | Creve Coeur, MO | 25d |
 | **Marathon Petroleum** | [Digital/Information Technology Co-op](https://go.vansh.nyc/1Tl) | Findlay, OH, San Antonio, TX | 26d |
 | **University Corporation for Atmospheric…** | [NSF Unidata Student Intern](https://go.vansh.nyc/1T9) | Boulder, CO | 26d |
 | **Draper** | [Machine Intelligence Intern](https://go.vansh.nyc/1To) | Cambridge, MA, Remote +1 | 27d |
-| **iCapital Network** | [Pre-Investments Technology Intern](https://go.vansh.nyc/23C) | New York, NY | 27d |
+| **iCapital Network** | [Pre-Investments Technology Intern](https://go.vansh.nyc/23C) | New York, NY | 28d |
 | **Hyundai Motor Company** | [Mobile App Validation Intern](https://go.vansh.nyc/1St) | Superior Charter Township, MI | 28d |
 | **Synopsys** | [R&D Intern, Hav](https://go.vansh.nyc/1Pw) | Sunnyvale, CA | 28d |
-| **Eli Lilly and Company** | [Technology Intern](https://go.vansh.nyc/1Pf) | Indianapolis, IN, Boston, MA +1 | 28d |
+| **Eli Lilly and Company** | [Technology Intern](https://go.vansh.nyc/1Pf) | Indianapolis, IN, Boston, MA +1 | 29d |
 | **Hook Music** | [QA Intern](https://go.vansh.nyc/1OR) | New York, NY | 29d |
 | **IPConfigure** | [Quality Assurance Intern, Browser-based Video Surveillance System](https://go.vansh.nyc/1OT) | Norfolk, VA | 29d |
 | **ISO New England** | [Student Intern, Market Analysis Tool](https://go.vansh.nyc/1OX) | Holyoke, MA | 29d |
@@ -637,8 +636,6 @@ _+317 more not shown_
 | **Simons Foundation** | [HPC Benchmarking Intern](https://go.vansh.nyc/1O5) | New York, NY | 29d |
 | **Lucid Motors** | [IT Infrastructure Intern](https://go.vansh.nyc/1NS) | Newark, CA | 29d |
 | **CACI** | [Digital Signal Processing Intern](https://go.vansh.nyc/1NI) | Sterling, VA | 29d |
-| **CME Group** | [Cyber Defense Monitoring Intern](https://go.vansh.nyc/1NG) | Chicago, IL | 29d |
-| **RTX** | [Digital Technology Intern](https://go.vansh.nyc/1Nu) 🇺🇸 | Tucson, AZ | 29d |
 
 ---
 
@@ -650,23 +647,23 @@ _+317 more not shown_
 
 | Company | Role | Location | Age |
 |---|---|---|---|
+| **Red Hawk Technologies** | [Entry Level AI Engineer](https://redhawktechnologies.applytojob.com/apply/E2isXl5Fee/Entry-Level-AI-Engineer) | Cincinnati, OH | 0d |
 | **Phenom People** | [Product Development Engineer 1 - AI-Native](https://careers.phenom.com/global/en/job/P-104781) | Horsham, PA | 0d |
 | **MITRE** | [Associate Cloud Developer](https://careers.mitre.org/us/en/job/R117424) | McLean, VA | 0d |
 | **MITRE** | [Modeling and Simulation Engineer - Associate](https://careers.mitre.org/us/en/job/R118190) | McLean, VA | 0d |
 | **MITRE** | [Associate Software Engineer](https://careers.mitre.org/us/en/job/R118031) | McLean, VA, Bedford, MA | 0d |
 | **MITRE** | [Associate Systems Engineer](https://careers.mitre.org/us/en/job/R118084) | McLean, VA, Bedford, MA | 0d |
-| **Achievers** | [Junior Software Engineer](https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed/apply) | Toronto, ON, Canada | 0d |
-| **Loop** | [AI Software Engineer New Grad](https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16) | Chicago, IL | 0d |
-| **Loop** | [AI Software Engineer New Grad](https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c) | SF | 0d |
-| **Loop** | [AI Software Engineer New Grad](https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2) | NYC | 0d |
+| **Achievers** | [Junior Software Engineer](https://jobs.lever.co/achievers/fce30ae7-2bfc-4853-862b-fe6ab337feed/apply) | Toronto, ON, Canada | 1d |
+| **Loop** | [AI Software Engineer New Grad](https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16) | Chicago, IL | 1d |
+| **Loop** | [AI Software Engineer New Grad](https://ats.rippling.com/loop/jobs/c1fe1348-1e2e-4678-85d9-8d4c6bca498c) | SF | 1d |
+| **Loop** | [AI Software Engineer New Grad](https://ats.rippling.com/loop/jobs/533fb89e-0bd4-46d9-aaed-63c0391a9ee2) | NYC | 1d |
 | **Together AI** | [New Grad 2027: Software Engineer](https://go.vansh.nyc/2cS) | San Francisco, CA | 1d |
 | **Agiliti** | [Associate Software Engineer](https://agiliti.wd5.myworkdayjobs.com/Corporate/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226) | Eden Prairie, MN | 1d |
 | **The Jackson Laboratory** | [Associate Scientific Software Engineer](https://thejacksonlaboratory.wd503.myworkdayjobs.com/External_JAX/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495) | Bar Harbor, ME, Farmington, CT | 1d |
-| **Visa** | [Software Engineer](https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Bellevue-WA/SW-Engineer_REF088996W-2) | Bellevue, WA | 1d |
 | **Netcompany** | [Software Developer - .NET](https://jobs.smartrecruiters.com/Netcompany1/744000169263186) | Leeds, UK | 1d |
 | **State of North Carolina** | [Cloud System Engineer](https://go.vansh.nyc/2cu) | Wake County, NC | 1d |
-| **BNY** | [Associate Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983) | NYC | 1d |
-| **Techary** | [Graduate Developer](https://job-boards.eu.greenhouse.io/techary/jobs/5015838101) | Orpington, UK | 1d |
+| **BNY** | [Associate Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983) | NYC | 2d |
+| **Techary** | [Graduate Developer](https://job-boards.eu.greenhouse.io/techary/jobs/5015838101) | Orpington, UK | 2d |
 | **Infinite Computer Solutions** | [Associate Application Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=58714) | Indiana | 2d |
 | **Infinite Computer Solutions** | [Application Developer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26656&siteid=5008&PageType=JobDetails&jobid=62603) | California | 2d |
 | **Treatspace** | [Associate Full-Stack Product Engineer](https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward) | Pittsburgh, PA | 2d |
@@ -698,7 +695,7 @@ _+317 more not shown_
 | **MTSI** | [Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133916401127) | Annapolis Junction, MD | 2d |
 | **Vodafone** | [Level 6 Software Engineer Apprentice](https://vodafone.eightfold.ai/careers/job/563018698591567) | London, UK, Newbury, UK | 2d |
 | **Booz Allen Hamilton** | [New Grad 2027: Systems Engineer](https://go.vansh.nyc/2cx) 🇺🇸 | McLean, VA, Charleston, SC +3 | 2d |
-| **DigiFlight** | [Software Engineer L1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1) | Fort Meade, MD | 2d |
+| **DigiFlight** | [Software Engineer L1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&jobId=9200978944902_1&requisitionId=9200978944902_1) | Fort Meade, MD | 3d |
 | **Meow** | [Software Engineer](https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application?embed=true) | NYC | 3d |
 | **Meow** | [Software Engineer](https://go.vansh.nyc/2bp) | New York, NY | 3d |
 | **Perplexity AI** | [Member of Technical Staff - Software Engineer, AI Policy and Strategic Initiati…](https://jobs.ashbyhq.com/perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725/application?embed=true) | Washington, DC, SF | 3d |
@@ -708,35 +705,35 @@ _+317 more not shown_
 | **OpenBots** | [Junior AI Engineer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454) | Sunrise, FL | 4d |
 | **BOOST LLC** | [Software Developer](https://boostllc.clearcompany.com/careers/jobs/1f8c27da-1c22-c5da-012c-4b94699166dd/apply) | Maryland | 4d |
 | **Mobility Ideal Health** | [Software Engineer 1](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68dce8d76018dd6f5b0950d78&id=8a7885a89447f94d019450e44ad12073) | Edison, NJ | 4d |
-| **TetraMem** | [Software Engineer 1 - Compiler & Runtime](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) | San Jose, CA | 4d |
-| **Lumen Technologies** | [Software Engineer 2](https://lumen.eightfold.ai/careers/job/1133917584274) | San Jose, CA | 4d |
-| **Lumen Technologies** | [Software Engineer 2 - AI-Native Development & Rapid Prototyping](https://lumen.eightfold.ai/careers/job/1133917583857) | Remote in USA | 4d |
-| **Teradyne** | [Automated Test Applications Engineer - Software Development, System Design & In…](https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA%29-MA/1437994700/?ats=successfactors) | North Reading, MA | 4d |
-| **Identity Digital** | [Software Engineer 1](https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply) | Bellevue, WA | 4d |
-| **Identity Digital** | [Software Engineer 1](https://identitydigital.clearcompany.com/careers/jobs/e2007734-a12a-ac58-b89e-f705b0b20f1b/apply) | Toronto, ON, Canada | 4d |
-| **QinetiQ** | [Synthetic Environments & Simulation New Grad](https://careers.qinetiq.com/job/Farnborough-Synthetic-Environments-&-Simulation-Graduate-UKI-2027-Engl/1466775533/?ats=successfactors) | Farnborough, UK | 4d |
-| **QinetiQ** | [Graduate Mission Systems Engineer](https://careers.qinetiq.com/job/Malvern-Mission-Systems-Graduate-Malvern-or-Lincoln-UKI-2027-Engl/1466759733/?ats=successfactors) | Malvern, UK, Lincolnshire, UK | 4d |
-| **QinetiQ** | [Software Engineering Apprentice Level 6](https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1466781533/?ats=successfactors) | Farnborough, UK | 4d |
-| **Constellium** | [Software Engineer Manufacturing Systems](https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors) | Ravenswood, WV | 4d |
-| **Auria** | [Software Developer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839ea2397fdc01a29afa9201675d) | Colorado Springs, CO, Reston, VA | 4d |
-| **Auria** | [Junior Software Developer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29e2dc0e438ef) | Colorado Springs, CO, Reston, VA | 4d |
-| **Ayar Labs** | [AI Automation - HR and Global Operations](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa2397f4601a27b997c45066a) | San Jose, CA | 4d |
-| **SEACORP** | [Software Engineer 1 - 4, Tactical Navigation Systems](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1775/application?c=seacorp) | Norfolk, VA | 4d |
-| **SEACORP** | [Systems Engineer 2](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1977/application?c=seacorp) | Middletown, RI | 4d |
-| **SEACORP** | [Software Engineer - Data Analytics](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1997/application?c=seacorp) | Manassas, VA | 4d |
-| **SEACORP** | [Software Engineer 1 - Combat Systems Development - Combat Systems Development](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1963/application?c=seacorp) | Middletown, RI | 4d |
-| **SEACORP** | [Software Engineer 1](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1935/application?c=seacorp) | Newport, RI | 4d |
-| **SEACORP** | [Software Engineer - Data Platforms](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1995/application?c=seacorp) | Manassas, VA | 4d |
-| **Huntington Ingalls Industries** | [Early Career Software Engineer](https://jobs.hii-tsd.com/job/Annapolis-Junction,-MD-Early-Career-Software-Engineer-30877-Mary/1444226200/?ats=successfactors) | Annapolis Junction, MD | 4d |
-| **Huntington Ingalls Industries** | [Software Engineer](https://go.vansh.nyc/2aA) | Annapolis Junction, MD | 4d |
-| **Huntington Ingalls Industries** | [Associate Software Engineer](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer,-Associate-(Engineer-Software-1%29-31585-Mary/1460423800/?ats=successfactors) | Columbia, MD | 4d |
-| **Quevera** | [Python API Developer - Software Engineer 0](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9200752546061_1&requisitionId=9200752546061_1) | Annapolis Junction, MD | 4d |
-| **Quevera** | [Junior Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72) | Odenton, MD | 4d |
-| **London Computer Systems** | [Website Designer/Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=9202094977426_35&requisitionId=9202094977426_35) | Cincinnati, OH | 4d |
-| **MIT Lincoln Laboratory** | [Software Engineer](https://careers.ll.mit.edu/job/Lexington-Software-Engineer-MA-02420/1451122700/?ats=successfactors) | Lexington, MA | 4d |
-| **MIT Lincoln Laboratory** | [Communications and Networks Software Development Engineer Assistant Staff](https://careers.ll.mit.edu/job/Lexington-Communications-and-Networks-Software-Development-Engineer-Assistant-Staff-MA-02420/1451789000/?ats=successfactors) | Lexington, MA | 4d |
-| **MIT Lincoln Laboratory** | [Assistant Technical Staff - Programming](https://careers.ll.mit.edu/job/Westford-Assistant-Staff-12-Programming-(LSSC%29-MA-01886/1451869400/?ats=successfactors) | Westford, MA | 4d |
-| **TSMC** | [AI Forward Deployed Engineer](https://ro.careers.tsmc.com/job/Phoenix-AI-Forward-Deployed-Engineer-AZ-85083/1367547866/?ats=successfactors) | Phoenix, AZ | 4d |
+| **TetraMem** | [Software Engineer 1 - Compiler & Runtime](https://tetramem.clearcompany.com/careers/jobs/2ac445de-b548-2ace-bb64-1a009f82507c/apply) | San Jose, CA | 5d |
+| **Lumen Technologies** | [Software Engineer 2](https://lumen.eightfold.ai/careers/job/1133917584274) | San Jose, CA | 5d |
+| **Lumen Technologies** | [Software Engineer 2 - AI-Native Development & Rapid Prototyping](https://lumen.eightfold.ai/careers/job/1133917583857) | Remote in USA | 5d |
+| **Teradyne** | [Automated Test Applications Engineer - Software Development, System Design & In…](https://jobs.teradyne.com/Teradyne/job/North-Reading-Automated-Test-Applications-Engineer-(SW-Dev_,-System-Design-&-Integration-North-Reading,-MA%29-MA/1437994700/?ats=successfactors) | North Reading, MA | 5d |
+| **Identity Digital** | [Software Engineer 1](https://identitydigital.clearcompany.com/careers/jobs/b410da75-22f3-5baa-5886-bd988ddfcf82/apply) | Bellevue, WA | 5d |
+| **Identity Digital** | [Software Engineer 1](https://identitydigital.clearcompany.com/careers/jobs/e2007734-a12a-ac58-b89e-f705b0b20f1b/apply) | Toronto, ON, Canada | 5d |
+| **QinetiQ** | [Synthetic Environments & Simulation New Grad](https://careers.qinetiq.com/job/Farnborough-Synthetic-Environments-&-Simulation-Graduate-UKI-2027-Engl/1466775533/?ats=successfactors) | Farnborough, UK | 5d |
+| **QinetiQ** | [Graduate Mission Systems Engineer](https://careers.qinetiq.com/job/Malvern-Mission-Systems-Graduate-Malvern-or-Lincoln-UKI-2027-Engl/1466759733/?ats=successfactors) | Malvern, UK, Lincolnshire, UK | 5d |
+| **QinetiQ** | [Software Engineering Apprentice Level 6](https://careers.qinetiq.com/job/Farnborough-Software-Engineering-Apprenticeship-Level-6-UKI-2027-Engl/1466781533/?ats=successfactors) | Farnborough, UK | 5d |
+| **Constellium** | [Software Engineer Manufacturing Systems](https://jobs.constellium.com/job/Ravenswood-Software-Engineer-Manufacturing-Systems-WV-26164-0068/1376272033/?ats=successfactors) | Ravenswood, WV | 5d |
+| **Auria** | [Software Developer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839ea2397fdc01a29afa9201675d) | Colorado Springs, CO, Reston, VA | 5d |
+| **Auria** | [Junior Software Developer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29e2dc0e438ef) | Colorado Springs, CO, Reston, VA | 5d |
+| **Ayar Labs** | [AI Automation - HR and Global Operations](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa2397f4601a27b997c45066a) | San Jose, CA | 5d |
+| **SEACORP** | [Software Engineer 1 - 4, Tactical Navigation Systems](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1775/application?c=seacorp) | Norfolk, VA | 5d |
+| **SEACORP** | [Systems Engineer 2](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1977/application?c=seacorp) | Middletown, RI | 5d |
+| **SEACORP** | [Software Engineer - Data Analytics](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1997/application?c=seacorp) | Manassas, VA | 5d |
+| **SEACORP** | [Software Engineer 1 - Combat Systems Development - Combat Systems Development](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1963/application?c=seacorp) | Middletown, RI | 5d |
+| **SEACORP** | [Software Engineer 1](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1935/application?c=seacorp) | Newport, RI | 5d |
+| **SEACORP** | [Software Engineer - Data Platforms](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1995/application?c=seacorp) | Manassas, VA | 5d |
+| **Huntington Ingalls Industries** | [Early Career Software Engineer](https://jobs.hii-tsd.com/job/Annapolis-Junction,-MD-Early-Career-Software-Engineer-30877-Mary/1444226200/?ats=successfactors) | Annapolis Junction, MD | 5d |
+| **Huntington Ingalls Industries** | [Software Engineer](https://go.vansh.nyc/2aA) | Annapolis Junction, MD | 5d |
+| **Huntington Ingalls Industries** | [Associate Software Engineer](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer,-Associate-(Engineer-Software-1%29-31585-Mary/1460423800/?ats=successfactors) | Columbia, MD | 5d |
+| **Quevera** | [Python API Developer - Software Engineer 0](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9200752546061_1&requisitionId=9200752546061_1) | Annapolis Junction, MD | 5d |
+| **Quevera** | [Junior Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&jobId=9205256829872_72&requisitionId=9205256829872_72) | Odenton, MD | 5d |
+| **London Computer Systems** | [Website Designer/Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=9202094977426_35&requisitionId=9202094977426_35) | Cincinnati, OH | 5d |
+| **MIT Lincoln Laboratory** | [Software Engineer](https://careers.ll.mit.edu/job/Lexington-Software-Engineer-MA-02420/1451122700/?ats=successfactors) | Lexington, MA | 5d |
+| **MIT Lincoln Laboratory** | [Communications and Networks Software Development Engineer Assistant Staff](https://careers.ll.mit.edu/job/Lexington-Communications-and-Networks-Software-Development-Engineer-Assistant-Staff-MA-02420/1451789000/?ats=successfactors) | Lexington, MA | 5d |
+| **MIT Lincoln Laboratory** | [Assistant Technical Staff - Programming](https://careers.ll.mit.edu/job/Westford-Assistant-Staff-12-Programming-(LSSC%29-MA-01886/1451869400/?ats=successfactors) | Westford, MA | 5d |
+| **TSMC** | [AI Forward Deployed Engineer](https://ro.careers.tsmc.com/job/Phoenix-AI-Forward-Deployed-Engineer-AZ-85083/1367547866/?ats=successfactors) | Phoenix, AZ | 5d |
 | **Britebound** | [Junior Software Engineer](https://recruiting.ultipro.com/mas1013mhe/JobBoard/f6cd4db5-9f3a-41cd-ae27-64d67f74f069/OpportunityDetail?opportunityId=e9e6e33c-267e-461e-b3b3-5617c9ae8627) | Boston, MA | 5d |
 | **Deloitte** | [Tech & Transformation New Grad - Engineering](https://careers.deloitte.ca/job/Toronto,-ON-Tech-&-Transformation-Engineering-New-Grad-2027-Multiple-Locations-ON-M5H-0A9/1455672100/?ats=successfactors) | Montreal, QC, Canada, Toronto, ON, Canada +1 | 5d |
 | **Deloitte** | [Engineering New Grad - EAI&D](https://careers.deloitte.ca/job/Toronto,-ON-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-1-ON-M5H-0A9/1455672200/?ats=successfactors) | Montreal, QC, Canada, Toronto, ON, Canada +1 | 5d |
@@ -751,7 +748,7 @@ _+317 more not shown_
 | **Lockheed Martin** | [Software Engineer - Modeling & Simulation, RMS Core (Master's)](https://go.vansh.nyc/29Q) 🇺🇸 | Mt Laurel Township, NJ | 5d |
 | **Lockheed Martin** | [Software Engineer Associate - RMS Core](https://lockheedmartin.eightfold.ai/careers/job/996478597866) | Owego, NY | 5d |
 
-_+336 more not shown_
+_+334 more not shown_
 
 <a id="newgrad-frontend"></a>
 
@@ -761,13 +758,13 @@ _+336 more not shown_
 |---|---|---|---|
 | **GlobalFoundries** | [New Grad 2027: CPU IP Design Engineer](https://go.vansh.nyc/2cJ) | Santa Clara, CA | 2d |
 | **Infineon Technologies** | [Digital Design Engineer](https://go.vansh.nyc/2bP) | San Jose, CA | 2d |
-| **Pioneering Evolution** | [Junior Software Engineer - .NET/Angular](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1) | Arlington County, Arlington, VA | 3d |
-| **Auria** | [UI/UX Developer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29ae86b4e1682) | Colorado Springs, CO, Reston, VA | 4d |
-| **IBM** | [Associate Applied AI Specialist - Front-End Development](https://careers.ibm.com/en_US/careers/JobDetail?jobId=150442) | Calgary, AB, Canada, Bedford, NS, Canada | 5d |
+| **Pioneering Evolution** | [Junior Software Engineer - .NET/Angular](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6a353f7f-f18f-48ad-ac9e-c2ba710d511c&jobId=9201656471906_1&requisitionId=9201656471906_1) | Arlington County, Arlington, VA | 4d |
+| **Auria** | [UI/UX Developer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a78839fa2397dff01a29ae86b4e1682) | Colorado Springs, CO, Reston, VA | 5d |
+| **IBM** | [Associate Applied AI Specialist - Front-End Development](https://careers.ibm.com/en_US/careers/JobDetail?jobId=150442) | Calgary, AB, Canada, Bedford, NS, Canada | 6d |
 | **TriNet** | [Associate Front-End Developer](https://fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3004547) | Remote in USA, Atlanta, GA | 12d |
 | **TriNet** | [Associate Front-End Developer](https://go.vansh.nyc/25I) | Remote, Atlanta, GA | 12d |
 | **Oddball** | [Front End Accessibility Engineer](https://job-boards.greenhouse.io/oddball/jobs/8237487003) | Remote in USA | 14d |
-| **ProfileTree** | [Entry Level Web Developer (WordPress) - WordPress](https://profiletree.bamboohr.com/careers/92/) | Belfast, UK | 14d |
+| **ProfileTree** | [Entry Level Web Developer (WordPress) - WordPress](https://profiletree.bamboohr.com/careers/92/) | Belfast, UK | 15d |
 | **Roblox** | [Frontend Software Engineer – Early Career](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | San Mateo, CA | 15d |
 | **Intel** | [Physical Design Engineer (Master's)](https://go.vansh.nyc/1Yw) | Santa Clara, CA | 20d |
 | **Aurex** | [Software Engineer I, Game UI and Backend Development](https://go.vansh.nyc/1XK) | Huntsville, AL | 22d |
@@ -779,8 +776,11 @@ _+336 more not shown_
 
 | Company | Role | Location | Age |
 |---|---|---|---|
+| **Betty** | [Junior Insights Analyst](https://job-boards.greenhouse.io/bettyjobboard/jobs/5341484007) | London, UK | 0d |
 | **SpaceX** | [AI Tutor – Math](https://job-boards.greenhouse.io/spacexglobal/jobs/8966546002) | Remote in UK | 0d |
 | **WK Kellogg Co** | [Temporary Student Support - Retail Strategy](https://jobs.wkkellogg.com/us/en/job/18406) | Battle Creek, MI | 0d |
+| **Avera** | [Data Scientist](https://avera.wd5.myworkdayjobs.com/avera-careers/job/Sioux-Falls-SD/Data-Scientist_R-260032151) | Sioux Falls, SD | 0d |
+| **Manulife Financial** | [Associate Data Scientist](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Boston-Massachusetts/Associate-Data-Scientist_JR26110981-2) | Boston, MA, Toronto, ON, Canada | 0d |
 | **Benecard** | [Business Intelligence Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a72298ea-3808-4935-a1ac-07d4d323bbbc&jobId=9205807884963_3&requisitionId=9205807884963_3) | Nashville, TN, Clifton, NJ +2 | 0d |
 | **Stuller** | [Business Analyst](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090817160&lang=en-US) | Lafayette, LA | 0d |
 | **Battelle** | [Laboratory Data Processing Technician](https://jobs.battelle.org/us/en/job/76668) | Columbus, OH | 0d |
@@ -794,19 +794,17 @@ _+336 more not shown_
 | **MITRE** | [Associate Generative AI Engineer](https://careers.mitre.org/us/en/job/R117797) | McLean, VA, Bedford, MA | 0d |
 | **JB Harris Group** | [Junior Business & Data Analyst](https://jbh.bamboohr.com/careers/265/) | Newnan, GA | 0d |
 | **RWS** | [AI Data Specialist - Maltese](https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489/apply) | London, UK, Birkirkara, Malta +9 | 0d |
-| **NielsenIQ** | [Insights Analyst](https://jobs.smartrecruiters.com/NielsenIQ/744000169410589) | Ohio | 0d |
-| **Watlow** | [Rotational Engineer-AI Champion](https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20363) | St. Louis, MO | 1d |
+| **NielsenIQ** | [Insights Analyst](https://jobs.smartrecruiters.com/NielsenIQ/744000169410589) | Ohio | 1d |
 | **Lansing Board of Water & Light** | [Data Analyst 1 - Strategic Planning](https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Data-Analyst-I--Strategic-Planning_JR100591) | Lansing, MI | 1d |
 | **Pace Analytical Services** | [Scientist 1](https://pacelabs.wd108.myworkdayjobs.com/Careers/job/Saint-Rose-LA/Scientist-1_JR263496) | St Rose, LA | 1d |
 | **Milliman** | [Product Analyst](https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=67852ad1-5091-46b7-83d2-159410a2e9d7) | Brookfield, WI | 1d |
 | **Alstom** | [Engineering Data Analyst](https://jobsearch.alstom.com/job/Toronto-Engineering-Data-Analyst-ON/1469682233/?ats=successfactors) | Toronto, ON, Canada | 1d |
-| **Washington Nationals** | [Junior Analyst - Game Strategy](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=528ea71d-673a-4aae-af91-5817eace29ec) | Washington, DC | 1d |
-| **UT MD Anderson Cancer Center** | [Associate Cybersecurity Analyst](https://go.vansh.nyc/2d9) | Houston, TX | 1d |
+| **Washington Nationals** | [Junior Analyst - Game Strategy](https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=528ea71d-673a-4aae-af91-5817eace29ec) | Washington, DC | 2d |
+| **UT MD Anderson Cancer Center** | [Associate Cybersecurity Analyst](https://go.vansh.nyc/2d9) | Houston, TX | 2d |
 | **BAE Systems** | [Geographic Information System Technician 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307439) | Utah | 2d |
 | **General Atomics** | [Machine Learning Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5236877) | Poway, CA | 2d |
 | **Bank of Montreal** | [Data Science Analyst New Grad - Audit AI & Analytics](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1) | Toronto, ON, Canada | 2d |
 | **Ohio State University** | [Research Administration Management Analyst - Cancer Trials](https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Research-Administration-Management-Analyst---Cancer-Trials_R164937-2) | Columbus, OH | 2d |
-| **Snap** | [Machine Learning Engineer](https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/London-United-Kingdom/Machine-Learning-Engineer--Snapchat_R0047890) | London, UK | 2d |
 | **Wellmark** | [Data Wrangler](https://jobs.smartrecruiters.com/WellmarkInc/744000169171599) | Des Moines, IA | 2d |
 | **Southern Glazer's Wine & Spirits** | [NextGen OneTech Program - AI & Data](https://recruiting.southernglazers.com/job/Miramar-2027-NextGen-OneTech-Program-AI-&-Data-FL-33027/1452700000/?ats=successfactors) | Miami, FL | 2d |
 | **Southern Glazer's Wine & Spirits** | [New Grad 2027: NextGen OneTech Program, AI & Data](https://go.vansh.nyc/2bZ) | Miami, FL | 2d |
@@ -820,7 +818,7 @@ _+336 more not shown_
 | **National Grid** | [Asset Health Engineers](https://jobs-ats.nationalgrid.com/job/Warwick-Asset-Health-Engineers-CV34-6DA/1460658200/?ats=successfactors) | Warwick, UK | 2d |
 | **Grupo Bimbo** | [Marketing Analyst](https://grupobimbo.eightfold.ai/careers/job/790319851002) | Irving, TX | 2d |
 | **Vodafone** | [Graduate Finance Programme - Customer & Commercial Analytics](https://vodafone.eightfold.ai/careers/job/563018698281017) | Newbury, UK | 2d |
-| **IBM** | [Research Scientist - AI foundations](https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303) | Cambridge, MA | 2d |
+| **IBM** | [Research Scientist - AI foundations](https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303) | Cambridge, MA | 3d |
 | **NVIDIA** | [AI Research Scientist New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405) | Santa Clara, CA | 3d |
 | **Xylem** | [AI and Automation Solutions Analyst - Entry Level](https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Analyst---Entry-Level_R52250) | Clackamas County, OR, Vancouver, BC, Canada | 3d |
 | **Transdev** | [Data Analyst VIE](https://transdev.csod.com/ux/ats/careersite/1/requisition/10957/application?c=transdev) | Harrogate, UK | 4d |
@@ -838,27 +836,27 @@ _+336 more not shown_
 | **Stats Perform** | [Soccer In-Stadium Analyst](https://statsperformacademy.csod.com/ux/ats/careersite/3/requisition/5557/application?c=statsperformacademy) | Sunderland, UK | 4d |
 | **Brewer Science** | [Data Scientist 1, 2, Or 3](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a78839fa2397dff01a264f6738f1cb7) | Rolla, MO | 4d |
 | **Würth Industry USA** | [Article Control Specialist](https://recruiting.ultipro.com/wur1001wgna/JobBoard/34e6b3d9-3d90-4d17-8e3f-b817be812748/OpportunityDetail?opportunityId=0c4a6f37-2750-48d9-b86b-55cf43d955de) | Bondurant, IA, Greenwood, IN +4 | 4d |
-| **Wilson Daniels** | [BI Analyst](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68fe538780190088d7efd0b19&id=8a7885aca1f5f45201a232efe60734c0) | NYC | 4d |
-| **Wayne State University** | [Research Assistant - Dept. Ophthalmology, Visual and Anatomical Sciences](https://waynetalent.csod.com/ux/ats/careersite/2/requisition/3621/application?c=waynetalent) | Detroit, MI | 4d |
-| **United Wheels** | [Junior Data Engineer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981) | Miamisburg, OH | 4d |
-| **MSC Mediterranean Shipping Company** | [Export Trade Analyst](https://msc.csod.com/ux/ats/careersite/4/requisition/4957/application?c=msc) | NYC | 4d |
-| **Mitsubishi Electric Research Laboratori…** | [Postdoctoral Research Fellow - Quantum Technologies](https://merl.clearcompany.com/careers/jobs/02e5b948-2d83-668a-abec-bac02b2a4b45/apply) | Cambridge, MA | 4d |
-| **GSMS** | [Pricing Analyst](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195f28e86970a5a&id=8a78879ea2397f4701a25c2d39b044ef) | Camarillo, CA | 4d |
-| **3 Reasons Consulting** | [Data Analyst - Military Health](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67e50c172017e7373b0a509cd&id=8a78839ea2397fdc01a28b0eb5316c8b) | Falls Church, VA | 4d |
-| **Southwire** | [PT Professional](https://careers.southwire.com/job/RemoteOther-PT-Professional-Remo-RemoteOth/1460855400/?ats=successfactors) | Remote in USA | 4d |
-| **QinetiQ** | [Data Scientist Graduate](https://careers.qinetiq.com/job/Farnborough-Data-Science-Graduate,-Farnborough-or-Malvern-UKI-2027-Engl/1466762933/?ats=successfactors) | Malvern, UK, Farnborough, UK | 4d |
-| **QinetiQ** | [Data Scientist Apprentice - UKI](https://careers.qinetiq.com/job/Lincoln-Data-Scientist-Apprenticeship-Level-6-UKI-2027-Engl/1466763733/?ats=successfactors) | Lincolnshire, UK | 4d |
-| **Colas** | [Business Intelligence Developer](https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors) | Morristown, NJ | 4d |
-| **Salute** | [Data Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&jobId=9203188216758_133&requisitionId=9203188216758_133) | Remote in USA | 4d |
-| **The Davey Tree Expert Company** | [Traveling Field Technician](https://jobs.davey.com/job/Charlotte-Traveling-Field-Technician-NC-28205/1133050100/?ats=successfactors) | North Carolina | 4d |
-| **Huntington Ingalls Industries** | [Data Engineer Intern](https://jobs.hii-tsd.com/job/Augusta,-GA-Data-Engineer-(Skillbridge-Intern%29-28499-Geor/1390994800/?ats=successfactors) | Augusta, GA | 4d |
-| **CRH** | [Hydrometrist](https://jobs.crh.com/job/Theale-Hydrometrist-Theale-WBK/1466209633/?ats=successfactors) | Theale, Reading, UK | 4d |
-| **Fitch Group** | [Analytics Engineer](https://careers.fitch.group/job/London-Analytics-Engineer/1387439533/?ats=successfactors) | London, UK | 4d |
-| **Valley National Bank** | [Data and Transformation Associate](https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001243467900) | Morristown, NJ, NYC | 4d |
-| **MIT Lincoln Laboratory** | [Data Analyst](https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors) | Lexington, MA | 4d |
-| **MIT Lincoln Laboratory** | [Data Analysts](https://careers.ll.mit.edu/job/Lexington-Data-Analysts-MA-02420/1447775200/?ats=successfactors) | Lexington, MA | 4d |
-| **MIT Lincoln Laboratory** | [Robotics and Autonomy Assistant Staff](https://careers.ll.mit.edu/job/Lexington-Robotics-and-Autonomy-Assistant-Staff-MA-02420/1448148800/?ats=successfactors) | Lexington, MA | 4d |
-| **MIT Lincoln Laboratory** | [Systems Analyst - Assistant Staff](https://careers.ll.mit.edu/job/Lexington-Systems-Analyst-Assistant-Staff-MA-02420/1456323800/?ats=successfactors) | Lexington, MA | 4d |
+| **Wilson Daniels** | [BI Analyst](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68fe538780190088d7efd0b19&id=8a7885aca1f5f45201a232efe60734c0) | NYC | 5d |
+| **Wayne State University** | [Research Assistant - Dept. Ophthalmology, Visual and Anatomical Sciences](https://waynetalent.csod.com/ux/ats/careersite/2/requisition/3621/application?c=waynetalent) | Detroit, MI | 5d |
+| **United Wheels** | [Junior Data Engineer](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68ab5129a018afbd77ef02487&id=8a78839ea2397fdc01a2514c840d1981) | Miamisburg, OH | 5d |
+| **MSC Mediterranean Shipping Company** | [Export Trade Analyst](https://msc.csod.com/ux/ats/careersite/4/requisition/4957/application?c=msc) | NYC | 5d |
+| **Mitsubishi Electric Research Laboratori…** | [Postdoctoral Research Fellow - Quantum Technologies](https://merl.clearcompany.com/careers/jobs/02e5b948-2d83-668a-abec-bac02b2a4b45/apply) | Cambridge, MA | 5d |
+| **GSMS** | [Pricing Analyst](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195f28e86970a5a&id=8a78879ea2397f4701a25c2d39b044ef) | Camarillo, CA | 5d |
+| **3 Reasons Consulting** | [Data Analyst - Military Health](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67e50c172017e7373b0a509cd&id=8a78839ea2397fdc01a28b0eb5316c8b) | Falls Church, VA | 5d |
+| **Southwire** | [PT Professional](https://careers.southwire.com/job/RemoteOther-PT-Professional-Remo-RemoteOth/1460855400/?ats=successfactors) | Remote in USA | 5d |
+| **QinetiQ** | [Data Scientist Graduate](https://careers.qinetiq.com/job/Farnborough-Data-Science-Graduate,-Farnborough-or-Malvern-UKI-2027-Engl/1466762933/?ats=successfactors) | Malvern, UK, Farnborough, UK | 5d |
+| **QinetiQ** | [Data Scientist Apprentice - UKI](https://careers.qinetiq.com/job/Lincoln-Data-Scientist-Apprenticeship-Level-6-UKI-2027-Engl/1466763733/?ats=successfactors) | Lincolnshire, UK | 5d |
+| **Colas** | [Business Intelligence Developer](https://colas.jobs.hr.cloud.sap/job/TONAWANDA-Business-Intelligence-Developer-I-NY-14150/1379220557/?ats=successfactors) | Morristown, NJ | 5d |
+| **Salute** | [Data Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&jobId=9203188216758_133&requisitionId=9203188216758_133) | Remote in USA | 5d |
+| **The Davey Tree Expert Company** | [Traveling Field Technician](https://jobs.davey.com/job/Charlotte-Traveling-Field-Technician-NC-28205/1133050100/?ats=successfactors) | North Carolina | 5d |
+| **Huntington Ingalls Industries** | [Data Engineer Intern](https://jobs.hii-tsd.com/job/Augusta,-GA-Data-Engineer-(Skillbridge-Intern%29-28499-Geor/1390994800/?ats=successfactors) | Augusta, GA | 5d |
+| **CRH** | [Hydrometrist](https://jobs.crh.com/job/Theale-Hydrometrist-Theale-WBK/1466209633/?ats=successfactors) | Theale, Reading, UK | 5d |
+| **Fitch Group** | [Analytics Engineer](https://careers.fitch.group/job/London-Analytics-Engineer/1387439533/?ats=successfactors) | London, UK | 5d |
+| **Valley National Bank** | [Data and Transformation Associate](https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001243467900) | Morristown, NJ, NYC | 5d |
+| **MIT Lincoln Laboratory** | [Data Analyst](https://careers.ll.mit.edu/job/Lexington-Data-Analyst-MA-02420/1452537000/?ats=successfactors) | Lexington, MA | 5d |
+| **MIT Lincoln Laboratory** | [Data Analysts](https://careers.ll.mit.edu/job/Lexington-Data-Analysts-MA-02420/1447775200/?ats=successfactors) | Lexington, MA | 5d |
+| **MIT Lincoln Laboratory** | [Robotics and Autonomy Assistant Staff](https://careers.ll.mit.edu/job/Lexington-Robotics-and-Autonomy-Assistant-Staff-MA-02420/1448148800/?ats=successfactors) | Lexington, MA | 5d |
+| **MIT Lincoln Laboratory** | [Systems Analyst - Assistant Staff](https://careers.ll.mit.edu/job/Lexington-Systems-Analyst-Assistant-Staff-MA-02420/1456323800/?ats=successfactors) | Lexington, MA | 5d |
 | **Clera** | [Founding Member of Technical Staff, Research Engineer, Pre-training](https://go.vansh.nyc/2b3) | San Francisco, CA | 5d |
 | **Great American Insurance Group** | [New Grad 2027: Associate Data Scientist](https://go.vansh.nyc/2bl) | Richfield, OH | 5d |
 | **Pike Corporation** | [GIS Technician 1](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004079) | Raleigh, NC | 5d |
@@ -878,9 +876,8 @@ _+336 more not shown_
 | **Securitas Technology** | [Application Engineer - Robotics](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&jobId=9201260679474_605&requisitionId=9201260679474_605) | Uniontown, OH | 5d |
 | **Curinos** | [Data Analyst - Technical Success](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d6d36b1-bedf-4c57-88e7-3817e50bbf21&jobId=9202280454211_1&requisitionId=9202280454211_1) | NYC | 5d |
 | **Ultium Cells** | [Vision Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aada650-9516-4fad-a8af-527c53c40e64&jobId=9201879700997_35&requisitionId=9201879700997_35) | Warren, OH | 5d |
-| **Accenture** | [Data Engineer with AI Knowledge - Associate Manager](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London/Data-Engineer_R00323198) | London, UK, Bristol, UK +2 | 5d |
 
-_+251 more not shown_
+_+245 more not shown_
 
 <a id="newgrad-quant"></a>
 
@@ -892,12 +889,12 @@ _+251 more not shown_
 | **S&P Global** | [IMPACT Graduate](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/IMPACT-Graduate---GPCS---DC_333540-1) | Washington, DC | 3d |
 | **S&P Global** | [IMPACT Graduate New Grad](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/IMPACT-Graduate---ETSS_333551-2) | Houston, TX | 3d |
 | **New York Life Insurance Company** | [Quantitative Research Analyst Senior Associate](https://newyorklife.eightfold.ai/careers/job/45759905) | NYC | 5d |
-| **Stanford University** | [Predoctoral Research Fellow](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201190) | Stanford, CA | 5d |
-| **ION Group** | [Product Management Quantitative Analyst - 2027 Leadership Development Program](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply) | Uniondale, NY | 9d |
-| **ION Group** | [New Grad 2027: Product Management Quantitative Analyst, Leadership Development…](https://go.vansh.nyc/26H) | Uniondale, NY | 9d |
+| **Stanford University** | [Predoctoral Research Fellow](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201190) | Stanford, CA | 6d |
+| **ION Group** | [Product Management Quantitative Analyst - 2027 Leadership Development Program](https://jobs.lever.co/ion/619d22de-14cc-486e-89eb-929f783621a6/apply) | Uniondale, NY | 10d |
+| **ION Group** | [New Grad 2027: Product Management Quantitative Analyst, Leadership Development…](https://go.vansh.nyc/26H) | Uniondale, NY | 10d |
 | **Milliman** | [Quantitative Analyst](https://go.vansh.nyc/259) | Chicago, IL | 12d |
 | **Smartodds** | [Junior / Mid-level Quant Developer - Quant Research & Execution](https://smartodds.applytojob.com/apply/8PrM0z30YJ/Junior-Midlevel-Quant-Developer-Quant-Research-Execution) | London, UK | 13d |
-| **Johns Hopkins Applied Physics Laboratory** | [New Grad: Quantum Software Engineer](https://go.vansh.nyc/1ZM) | Laurel, MD | 16d |
+| **Johns Hopkins Applied Physics Laboratory** | [New Grad: Quantum Software Engineer](https://go.vansh.nyc/1ZM) | Laurel, MD | 17d |
 | **Gauntlet Networks** | [Quant Developer – Early Career](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344/apply) | SF, LA +4 | 20d |
 | **FHLBank Chicago** | [Model Risk Analyst](https://fhlbc.wd1.myworkdayjobs.com/search/job/Chicago/Model-Risk-Analyst_R2600578) | Chicago, IL | 23d |
 | **NVIDIA** | [New Grad 2027: AI and Quant DevTech Engineer (Master's)](https://go.vansh.nyc/1S8) | Santa Clara, CA, New York, NY | 27d |
@@ -917,20 +914,20 @@ _+251 more not shown_
 | **Petmate** | [Associate Product Manager - Consumer Goods](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1) | Arlington, TX | 3d |
 | **Tacony** | [Associate Product Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94) | Fenton, MO | 3d |
 | **Marketlab** | [Product Management Specialist - New Product Development](https://recruiting.ultipro.com/WIN1014WINDQ/JobBoard/712ad02c-e865-4454-b2bd-4169a9068265/OpportunityDetail?opportunityId=27aff6e8-cf66-45f2-989a-00f90f210f97) | Caledonia, MI | 4d |
-| **Identity Digital** | [Associate Product Manager](https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply) | Denver, CO | 4d |
-| **Landis+Gyr** | [Product Manager](https://careers.landisgyr.com/job/United-States-(Remote%29-Product-Manager/1440735933/?ats=successfactors) | Remote in USA | 4d |
-| **IBM** | [Entry Level Product Management](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130794) | Poughkeepsie, NY | 5d |
-| **HMSA** | [Associate Technical Product Manager](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001239989406) | Honolulu, HI | 5d |
+| **Identity Digital** | [Associate Product Manager](https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply) | Denver, CO | 5d |
+| **Landis+Gyr** | [Product Manager](https://careers.landisgyr.com/job/United-States-(Remote%29-Product-Manager/1440735933/?ats=successfactors) | Remote in USA | 5d |
+| **IBM** | [Entry Level Product Management](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130794) | Poughkeepsie, NY | 6d |
+| **HMSA** | [Associate Technical Product Manager](https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001239989406) | Honolulu, HI | 6d |
 | **exacare ai** | [Data Product and Strategy Associate](https://ats.rippling.com/exacare-inc/jobs/4ab5ffd7-cf88-4cf9-8974-94b982ab5b77) | Toronto, ON, Canada | 9d |
 | **Duravant** | [Technical Product Manager](https://www.paycomonline.net/v4/ats/web.php/portal/1b9eb1b245fa27e0bb863025ec5d59f2/jobs/145652) | Wood Dale, IL | 9d |
 | **Motorola Solutions** | [Product Owner](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Illinois-US-Offsite/Product-Owner---Remote_R71731) | Texas, New Hampshire +3 | 9d |
 | **Motorola Solutions** | [Junior Product Owner - Command Center Voice Software](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/UK-Scotland-OFFSITE/Junior-Product-Owner---Command-Center-Voice-Software_R69198) | London, UK, Scotland, UK | 9d |
-| **ION Group** | [Product Management Analyst - Leadership Development Program](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply) | Uniondale, NY | 9d |
-| **JP Morgan Chase** | [Public Finance Analyst - Digital Products](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818458) | SF | 11d |
+| **ION Group** | [Product Management Analyst - Leadership Development Program](https://jobs.lever.co/ion/47f3dd5c-a704-4682-a65e-db6454d02836/apply) | Uniondale, NY | 10d |
+| **JP Morgan Chase** | [Public Finance Analyst - Digital Products](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818458) | SF | 12d |
 | **Fifth Third Bank** | [Digital Product Owner Associate](https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Digital-Product-Owner-Associate_R76087) | Cincinnati, OH | 13d |
 | **Puma** | [Apprentice Product Line Management Sportstyle Footwear](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/PUMA-Boston-International-Office/Apprentice-Product-Line-Management-Sportstyle-Footwear_R44946) | Boston, MA | 13d |
 | **FieldPulse** | [Associate Product Manager](https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42) | Dallas, TX | 13d |
-| **Allianz** | [Junior Product Specialist](https://internal-careers.allianz.com/job/Owings-Mills-Junior-Product-Specialist-MD-21117/1467310733/?ats=successfactors) | Owings Mills, MD | 13d |
+| **Allianz** | [Junior Product Specialist](https://internal-careers.allianz.com/job/Owings-Mills-Junior-Product-Specialist-MD-21117/1467310733/?ats=successfactors) | Owings Mills, MD | 14d |
 | **Anduril** | [Product Manager New Grad](https://boards.greenhouse.io/andurilindustries/jobs/5277788007) | Washington, DC, Costa Mesa, CA | 14d |
 | **Applied Materials** | [Marketing Analyst - New College Grad-Master's](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Marketing-Analyst--New-College-Grad--Master-s--Santa-Clara--CA-_R2635818) | Santa Clara, CA | 15d |
 | **Cheiron** | [Associate Product Manager - Technical](https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true) | Los Altos, CA | 15d |
@@ -941,11 +938,11 @@ _+251 more not shown_
 | **Kashi Clinical Laboratories** | [LIMS Product Manager](https://kashilab.bamboohr.com/careers/86/) | Portland, OR | 16d |
 | **Xtract One** | [Associate Product Manager](https://xtractone.bamboohr.com/careers/232/) | Fredericton, NB, Canada | 16d |
 | **Hunter Douglas** | [Associate Manufacturing Engineer](https://jobs.hunterdouglas.com/division/hunterdouglas/job/8233202003?gh_jid=8233202003) | Broomfield, CO | 19d |
-| **Pugpig** | [Product Manager](https://pugpig.recruitee.com/o/product-manager-1) | London, UK | 19d |
+| **Pugpig** | [Product Manager](https://pugpig.recruitee.com/o/product-manager-1) | London, UK | 20d |
 | **Ria Money Transfer** | [Associate Product Manager - Omnichannel](https://jobs.ashbyhq.com/ria-money-transfer/ceebcfd5-cac9-4662-b63a-76f94c4633cc/application?embed=true) | Denver, CO | 23d |
 | **Grasshopper Bank** | [Product Manager - Business Banking and Lending](https://grasshopper.pinpointhq.com/en/postings/f54d39f7-12e5-4d92-9600-509e5adc8f5c?ats=pinpointhq) | Remote in USA, NYC | 27d |
-| **Fin** | [Senior Forward Deployed Product Manager](https://job-boards.greenhouse.io/intercom/jobs/8437896) | Chicago, IL | 28d |
-| **Fin** | [Staff Forward Deployed Product Manager](https://job-boards.greenhouse.io/intercom/jobs/8437863) | London, UK | 28d |
+| **Fin** | [Senior Forward Deployed Product Manager](https://job-boards.greenhouse.io/intercom/jobs/8437896) | Chicago, IL | 29d |
+| **Fin** | [Staff Forward Deployed Product Manager](https://job-boards.greenhouse.io/intercom/jobs/8437863) | London, UK | 29d |
 
 <a id="newgrad-hardware"></a>
 
@@ -953,20 +950,23 @@ _+251 more not shown_
 
 | Company | Role | Location | Age |
 |---|---|---|---|
+| **BAE Systems** | [SCA Engineering Technician 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308690) | Patuxent River, MD | 0d |
+| **Google** | [Silicon Digital Design Engineer](https://www.google.com/about/careers/applications/jobs/results/139167400032379590) | San Jose, CA, Sunnyvale, CA | 0d |
 | **SpaceX** | [Software Engineer - Hardware Test & Automation, Starlink](https://boards.greenhouse.io/spacex/jobs/9003982002) | Redmond, WA | 0d |
+| **Tutor Intelligence** | [Electrical Engineer – Early Career - Robotics](https://jobs.ashbyhq.com/tutor-intelligence/a76329b0-b3bb-44bc-a682-84c858478611/application?embed=true) | Watertown, MA | 0d |
 | **Tesla** | [Systems Engineer - Energy Service Tooling](https://www.tesla.com/careers/search/job/293904) | Hayward, CA | 0d |
 | **Idaho National Laboratory** | [Early Career Researcher - Radiation-Hardened Resilient Instrumentation and Cont…](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2551) | Idaho Falls, ID | 0d |
 | **MITRE** | [Associate Microelectronics Process Technician](https://careers.mitre.org/us/en/job/R118270) | Albuquerque, NM | 0d |
 | **MITRE** | [Associate FIB-SEM Engineer](https://careers.mitre.org/us/en/job/R117799) | Albuquerque, NM | 0d |
 | **MITRE** | [Associate Embedded Software Engineer](https://careers.mitre.org/us/en/job/R117606) | Bedford, MA | 0d |
 | **MITRE** | [Associate FPGA / ASIC Design Engineer](https://careers.mitre.org/us/en/job/R117605) | Bedford, MA | 0d |
-| **Mujin** | [Robotics Software Engineer I, Integration (Master's)](https://go.vansh.nyc/2d8) | Suwanee, GA | 0d |
-| **Qualcomm** | [SoC Power Design Engineer - ASICS Engineering](https://qualcomm.eightfold.ai/careers/job/446721658131) | San Diego, CA | 0d |
+| **Mujin** | [Robotics Software Engineer I, Integration (Master's)](https://go.vansh.nyc/2d8) | Suwanee, GA | 1d |
+| **Qualcomm** | [SoC Power Design Engineer - ASICS Engineering](https://qualcomm.eightfold.ai/careers/job/446721658131) | San Diego, CA | 1d |
 | **Qualis** | [Early Career Electrical Design Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&jobId=9201050578101_98&requisitionId=9201050578101_98) | Huntsville, AL | 1d |
 | **Hyve Solutions** | [System Engineer](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59408) | Fremont, CA | 1d |
 | **Hyve Solutions** | [System Engineer](https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/System-Engineer_R59352-1) | Oregon, Fremont, CA | 1d |
 | **Foxconn Industrial Internet** | [Debug Technician](https://foxconnwi.pinpointhq.com/en/postings/6ee58894-9c32-408a-9d4b-e848c85dd738?ats=pinpointhq) | Mt Pleasant, WI | 1d |
-| **Rocket Lab Corporation** | [Electrical Engineer 1](https://job-boards.greenhouse.io/rocketlab/jobs/8241866003) | Long Beach, CA | 1d |
+| **Rocket Lab Corporation** | [Electrical Engineer 1](https://job-boards.greenhouse.io/rocketlab/jobs/8241866003) | Long Beach, CA | 2d |
 | **BAE Systems** | [Components Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304113) | Fort Wayne, IN | 2d |
 | **BAE Systems** | [Hardware Engineer 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304563) | Manchester, NH, Nashua, NH +1 | 2d |
 | **BAE Systems** | [Power Supply Test Engineer](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304672) | Fort Wayne, IN | 2d |
@@ -1000,59 +1000,56 @@ _+251 more not shown_
 | **Infineon Technologies** | [Graduate Test Development Engineer](https://infineon.eightfold.ai/careers/job/563808972414360) | Leominster, MA | 2d |
 | **Infineon Technologies** | [Design/Verification Engineering Trainee](https://infineon.eightfold.ai/careers/job/563808972452713) | Bristol, UK | 2d |
 | **Infineon Technologies** | [Lab Technician](https://infineon.eightfold.ai/careers/job/563808972376778) | San Jose, CA | 2d |
-| **Charles River Laboratories International** | [Electronic Technician](https://careers.criver.com/job/Charleston-Electronic-Technician-SC-29407/1459509700/?ats=successfactors) | Charleston, SC | 2d |
 | **Leonardo DRS** | [Product Engineer New Grad](https://careers.leonardodrs.com/job/Dallas-Product-Engineer-New-Grad-TX-75243/1449792200/?ats=successfactors) | Dallas, TX | 2d |
 | **Leonardo DRS** | [Product Engineer](https://careers.leonardodrs.com/job/Dallas-Product-Engineer-TX-75243/1404212500/?ats=successfactors) | Dallas, TX | 2d |
 | **Leonardo DRS** | [Test Engineer 1 New Grad](https://careers.leonardodrs.com/job/Danbury-Test-Engineer-I-2027-New-Grad-Opportunity-CT-06810-8147/1458454500/?ats=successfactors) | Danbury, CT | 2d |
-| **New Eagle** | [Hardware Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b68190-d64b-4649-81ca-3ffb914ba1fe&jobId=619419298_1&requisitionId=619419298_1) | Ann Arbor, MI | 2d |
+| **New Eagle** | [Hardware Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e7b68190-d64b-4649-81ca-3ffb914ba1fe&jobId=619419298_1&requisitionId=619419298_1) | Ann Arbor, MI | 3d |
 | **ASRC Federal** | [Technician Apprentice](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33272) | Florida | 3d |
 | **Micron Technology** | [Engineer New Grad - Memory Innovation, Cmbu](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad--Engineer--Memory-Innovation--CMBU-_JR121172) | San Jose, CA, Folsom, CA | 3d |
 | **NIKSUN** | [Senior Engineer Product Platform Hardware](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207187390811_1&requisitionId=9207187390811_1) | Princeton, NJ | 3d |
 | **Toyota Automated Logistics** | [Software Developer](https://myjobs.adp.com/talcareers/cx/job-details?reqId=5001218303500) | Noblesville, IN | 3d |
 | **Advantest** | [Entry-Level Application Engineer - Semiconductor Test](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001236529100) | San Jose, CA | 3d |
 | **CPI Electron Device Business** | [Electronic Tester](https://myjobs.adp.com/cpiedb/cx/job-details?reqId=5001236322806) | Beverly, MA | 3d |
-| **Lockheed Martin** | [Software Engineer Early Career - Space](https://lockheedmartin.eightfold.ai/careers/job/996477505006) | Sunnyvale, CA | 3d |
-| **LG Energy Solution** | [Engineer 1 - ESS Development](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdd81bde-c04d-4821-8470-4bfe169d4493&jobId=9201818811749_1&requisitionId=9201818811749_1) | Phoenix, AZ | 3d |
+| **Lockheed Martin** | [Software Engineer Early Career - Space](https://lockheedmartin.eightfold.ai/careers/job/996477505006) | Sunnyvale, CA | 4d |
+| **LG Energy Solution** | [Engineer 1 - ESS Development](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cdd81bde-c04d-4821-8470-4bfe169d4493&jobId=9201818811749_1&requisitionId=9201818811749_1) | Phoenix, AZ | 4d |
 | **Rochester Electronics** | [Electronic Tester 1](https://workatrochester.csod.com/ux/ats/careersite/1/requisition/1047/application?c=workatrochester) | Newburyport, MA | 4d |
 | **Liquid Technology** | [Level 1 Computer Hardware Technician](https://liquid8.clearcompany.com/careers/jobs/07e101bd-027d-0db0-bbde-0d4d67526bd9/apply) | Brooklyn, NY | 4d |
 | **Liquid Technology** | [Computer Technician](https://liquid8.clearcompany.com/careers/jobs/a30fc3b5-5b7e-abf1-c271-319bf03b1951/apply) | Bensenville, IL | 4d |
-| **STMicroelectronics** | [Digital Design Engineer - Ipsys, Digital Design Front-End](https://stmicroelectronics.eightfold.ai/careers/job/563637173821033) | Edinburgh, UK | 4d |
-| **Teradyne** | [Hardware Verification Engineer New Grad](https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA%29-MA/1440199500/?ats=successfactors) | North Reading, MA | 4d |
-| **Teradyne** | [Factory Applications Engineer New Grad](https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA%29-MA/1459187400/?ats=successfactors) | North Reading, MA | 4d |
-| **Teradyne** | [Hardware Verification Engineer New Grad](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-Agoura-Hills,-CA%29-CA-91301/1441953400/?ats=successfactors) | Agoura Hills, CA | 4d |
-| **Teradyne** | [New Grad: Hardware Verification Engineer](https://go.vansh.nyc/2aN) | Agoura Hills, CA | 4d |
-| **imec** | [Test Engineer for Superconducting Electronics](https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec) | Kissimmee, FL | 4d |
-| **Teradyne** | [Hardware Verification Engineer](https://jobs.teradyne.com/Teradyne/job/Deer-Park-Hardware-Verification-Engineer-(Teradyne,-Deer-Park,-IL%29-IL/1459961700/?ats=successfactors) | Deer Park, IL | 4d |
-| **Rocketdyne** | [Associate Electrical Test Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=66057892_1&requisitionId=66057892_1) | Mason, OH | 4d |
-| **Rocketdyne** | [Electrical Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=96807983_44&requisitionId=96807983_44) | Mason, OH | 4d |
-| **NEP Group** | [Broadcast Systems Technician](https://nepgroup.clearcompany.com/careers/jobs/f3d36a75-8d89-384a-986c-4bb25c0214a8/apply) | Pittsburgh, PA | 4d |
-| **NEP Group** | [Integration Technician](https://nepgroup.clearcompany.com/careers/jobs/3066d65b-16ea-c263-8cfa-0f8062fb7e5d/apply) | Pittsburgh, PA | 4d |
-| **QinetiQ** | [Graduate Embedded Software Engineer](https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Graduate-UKI-2027-Engl/1466757733/?ats=successfactors) | Malvern, UK | 4d |
-| **Alstom** | [Transit Tech](https://jobsearch.alstom.com/job/Atlanta-Transit-Tech-GA-30301/1460375333/?ats=successfactors) | Atlanta, GA | 4d |
-| **MACOM** | [Diode Integration Engineer](https://macomtech.csod.com/ux/ats/careersite/4/requisition/2991/application?c=macomtech) | Lowell, MA | 4d |
-| **MACOM** | [Product Engineer](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3392/application?c=macomtech) | Lowell, MA | 4d |
-| **MACOM** | [Product Engineer 1 - RF/Microwave Module Products](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3576/application?c=macomtech) | Nashua, NH | 4d |
-| **MACOM** | [Electronic Design Engineer 1](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3895/application?c=macomtech) | Northampton, MA | 4d |
-| **MACOM** | [IC Layout Drafter](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3935/application?c=macomtech) | Lowell, MA | 4d |
-| **SEACORP** | [Test and Evaluation Technician 1 - II, III, IV](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1782/application?c=seacorp) | Norfolk, VA | 4d |
-| **SEACORP** | [Systems Engineer 1 - Electronic Warfare](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1871/application?c=seacorp) | Middletown, RI | 4d |
-| **SEACORP** | [System Engineer 1 - Platforms](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1999/application?c=seacorp) | Newport, RI | 4d |
-| **Huntington Ingalls Industries** | [Software Engineer](https://jobs.hii-tsd.com/job/Pocasset,-MA-Software-Engineer-30476-Mass/1435413100/?ats=successfactors) | Pocasset, Bourne, MA | 4d |
-| **Huntington Ingalls Industries** | [Systems Engineer 1 - Navy Training Systems](https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors) | Virginia Beach, VA | 4d |
-| **Huntington Ingalls Industries** | [Radio Frequency / Electronics Technician](https://jobs.hii-tsd.com/job/Dayton-Wright-Patterson-AFB,-O-RF-Electronics-Technician-Secret-Clearance-WPAFB-31262-Ohio/1453497400/?ats=successfactors) | Dayton, OH | 4d |
-| **Zones** | [ITAD Technician](https://jobs.jobvite.com/zones/job/onGcBfwA?nl=1&nl=1&fr=false) | Carol Stream, IL | 4d |
-| **Guerbet** | [Electrical Engineer 1](https://careers.guerbet.com/job/Cincinnati-Electrical-Engineer-I-OH-45201/1452129933/?ats=successfactors) | Cincinnati, OH | 4d |
-| **Fairwinds Technologies** | [Entry Level Front End Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&jobId=9201569063758_1&requisitionId=9201569063758_1) | Middletown, DE, Aberdeen Proving Ground, MD… | 4d |
-| **MIT Lincoln Laboratory** | [Electrical Engineer](https://careers.ll.mit.edu/job/Lexington-Electrical-Engineer-MA-02420/1451608300/?ats=successfactors) | Lexington, MA | 4d |
-| **MIT Lincoln Laboratory** | [Electronics and Test Engineer - Electronics, Circuits & Test Engineer](https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-Electronics,-Circuits-&-Test-Engineer-MA-02420/1453686000/?ats=successfactors) | Lexington, MA | 4d |
-| **MIT Lincoln Laboratory** | [Technician A - Electronic](https://careers.ll.mit.edu/job/Lexington-G94-Technician-A-(Electronic%29-MA-02420/1432873200/?ats=successfactors) | Lexington, MA | 4d |
-| **TSMC** | [AI Hardware Research Engineer](https://ro.careers.tsmc.com/job/San-Jose-Principal-Engineer,-AI-Hardware-Research-Engineer-(7870%29-CA-95101/1366373766/?ats=successfactors) | San Jose, CA | 4d |
+| **STMicroelectronics** | [Digital Design Engineer - Ipsys, Digital Design Front-End](https://stmicroelectronics.eightfold.ai/careers/job/563637173821033) | Edinburgh, UK | 5d |
+| **Teradyne** | [Hardware Verification Engineer New Grad](https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA%29-MA/1440199500/?ats=successfactors) | North Reading, MA | 5d |
+| **Teradyne** | [Factory Applications Engineer New Grad](https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineer,-New-College-Graduate,-(Teradyne,-North-Reading,-MA%29-MA/1459187400/?ats=successfactors) | North Reading, MA | 5d |
+| **Teradyne** | [Hardware Verification Engineer New Grad](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-Verification-Engineer,-New-College-Graduate,-(Teradyne,-Agoura-Hills,-CA%29-CA-91301/1441953400/?ats=successfactors) | Agoura Hills, CA | 5d |
+| **Teradyne** | [New Grad: Hardware Verification Engineer](https://go.vansh.nyc/2aN) | Agoura Hills, CA | 5d |
+| **imec** | [Test Engineer for Superconducting Electronics](https://imec.csod.com/ux/ats/careersite/29/requisition/9934/application?c=imec) | Kissimmee, FL | 5d |
+| **Teradyne** | [Hardware Verification Engineer](https://jobs.teradyne.com/Teradyne/job/Deer-Park-Hardware-Verification-Engineer-(Teradyne,-Deer-Park,-IL%29-IL/1459961700/?ats=successfactors) | Deer Park, IL | 5d |
+| **Rocketdyne** | [Associate Electrical Test Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=66057892_1&requisitionId=66057892_1) | Mason, OH | 5d |
+| **Rocketdyne** | [Electrical Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=96807983_44&requisitionId=96807983_44) | Mason, OH | 5d |
+| **NEP Group** | [Broadcast Systems Technician](https://nepgroup.clearcompany.com/careers/jobs/f3d36a75-8d89-384a-986c-4bb25c0214a8/apply) | Pittsburgh, PA | 5d |
+| **NEP Group** | [Integration Technician](https://nepgroup.clearcompany.com/careers/jobs/3066d65b-16ea-c263-8cfa-0f8062fb7e5d/apply) | Pittsburgh, PA | 5d |
+| **QinetiQ** | [Graduate Embedded Software Engineer](https://careers.qinetiq.com/job/Malvern-Embedded-Software-Engineering-Graduate-UKI-2027-Engl/1466757733/?ats=successfactors) | Malvern, UK | 5d |
+| **Auria** | [Junior-Mid Software Engineer - Sentinel](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826058e20ec40158e56e507a02b2&id=8a7883aca184742f01a1c583303d71ac) | Ogden, UT | 5d |
+| **Alstom** | [Transit Tech](https://jobsearch.alstom.com/job/Atlanta-Transit-Tech-GA-30301/1460375333/?ats=successfactors) | Atlanta, GA | 5d |
+| **MACOM** | [Diode Integration Engineer](https://macomtech.csod.com/ux/ats/careersite/4/requisition/2991/application?c=macomtech) | Lowell, MA | 5d |
+| **MACOM** | [Product Engineer](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3392/application?c=macomtech) | Lowell, MA | 5d |
+| **MACOM** | [Product Engineer 1 - RF/Microwave Module Products](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3576/application?c=macomtech) | Nashua, NH | 5d |
+| **MACOM** | [Electronic Design Engineer 1](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3895/application?c=macomtech) | Northampton, MA | 5d |
+| **MACOM** | [IC Layout Drafter](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3935/application?c=macomtech) | Lowell, MA | 5d |
+| **SEACORP** | [Test and Evaluation Technician 1 - II, III, IV](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1782/application?c=seacorp) | Norfolk, VA | 5d |
+| **SEACORP** | [Systems Engineer 1 - Electronic Warfare](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1871/application?c=seacorp) | Middletown, RI | 5d |
+| **SEACORP** | [System Engineer 1 - Platforms](https://seacorp.csod.com/ux/ats/careersite/5/requisition/1999/application?c=seacorp) | Newport, RI | 5d |
+| **Huntington Ingalls Industries** | [Software Engineer](https://jobs.hii-tsd.com/job/Pocasset,-MA-Software-Engineer-30476-Mass/1435413100/?ats=successfactors) | Pocasset, Bourne, MA | 5d |
+| **Huntington Ingalls Industries** | [Systems Engineer 1 - Navy Training Systems](https://jobs.hii-tsd.com/job/Virginia-Beach,-VA-Systems-Engineer-I-Navy-Training-Systems-31319-Virg/1455053200/?ats=successfactors) | Virginia Beach, VA | 5d |
+| **Huntington Ingalls Industries** | [Radio Frequency / Electronics Technician](https://jobs.hii-tsd.com/job/Dayton-Wright-Patterson-AFB,-O-RF-Electronics-Technician-Secret-Clearance-WPAFB-31262-Ohio/1453497400/?ats=successfactors) | Dayton, OH | 5d |
+| **Zones** | [ITAD Technician](https://jobs.jobvite.com/zones/job/onGcBfwA?nl=1&nl=1&fr=false) | Carol Stream, IL | 5d |
+| **Guerbet** | [Electrical Engineer 1](https://careers.guerbet.com/job/Cincinnati-Electrical-Engineer-I-OH-45201/1452129933/?ats=successfactors) | Cincinnati, OH | 5d |
+| **Fairwinds Technologies** | [Entry Level Front End Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1b9312ef-f8ad-43d2-926b-12997288c359&jobId=9201569063758_1&requisitionId=9201569063758_1) | Middletown, DE, Aberdeen Proving Ground, MD… | 5d |
+| **MIT Lincoln Laboratory** | [Electrical Engineer](https://careers.ll.mit.edu/job/Lexington-Electrical-Engineer-MA-02420/1451608300/?ats=successfactors) | Lexington, MA | 5d |
+| **MIT Lincoln Laboratory** | [Electronics and Test Engineer - Electronics, Circuits & Test Engineer](https://careers.ll.mit.edu/job/Lexington-Assistant-Staff-12-Electronics,-Circuits-&-Test-Engineer-MA-02420/1453686000/?ats=successfactors) | Lexington, MA | 5d |
+| **MIT Lincoln Laboratory** | [Technician A - Electronic](https://careers.ll.mit.edu/job/Lexington-G94-Technician-A-(Electronic%29-MA-02420/1432873200/?ats=successfactors) | Lexington, MA | 5d |
+| **TSMC** | [AI Hardware Research Engineer](https://ro.careers.tsmc.com/job/San-Jose-Principal-Engineer,-AI-Hardware-Research-Engineer-(7870%29-CA-95101/1366373766/?ats=successfactors) | San Jose, CA | 5d |
 | **J.W. Speaker** | [Electronic Engineering Technician](https://recruiting.ultipro.com/JWS1000/JobBoard/3f2cb93c-c041-b65a-1edb-09573a51de1a/OpportunityDetail?opportunityId=b041cfef-68c1-4751-ae9b-24cbe9fa3045) | Germantown, WI | 5d |
 | **Areté Associates** | [New Product Introduction Test Engineer New Grad](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201064605575_1&requisitionId=9201064605575_1) | Healdsburg, CA | 5d |
 | **Lockheed Martin** | [Electronics Engineer 2 - Space](https://lockheedmartin.eightfold.ai/careers/job/996476939595) | Cape Canaveral, FL | 5d |
-| **Lockheed Martin** | [Early Career Software Engineer - F35 Displays Applications](https://lockheedmartin.eightfold.ai/careers/job/996476225665) | Fort Worth, TX | 5d |
-| **Lockheed Martin** | [Entry-Level Test Engineer - Missile/Sensor Systems](https://lockheedmartin.eightfold.ai/careers/job/996477565007) | Orlando, FL | 5d |
-| **Lockheed Martin** | [Systems Integration & Test Engineer](https://lockheedmartin.eightfold.ai/careers/job/996477757847) | Chelmsford, MA | 5d |
 
 _+233 more not shown_
 
@@ -1065,7 +1062,7 @@ _+233 more not shown_
 | **MITRE** | [New Grad 2027: Intermediate Complex Systems Modeler (Master's)](https://go.vansh.nyc/2du) 🇺🇸 | McLean, VA, Bedford, MA | 0d |
 | **Westinghouse Electric Company** | [New Grad 2027: Business Systems and Tools Specialist, Leadership Development Pr…](https://go.vansh.nyc/28C) | Cranberry Township, PA | 9d |
 | **Inferact** | [Member of Technical Staff, Post-Training Infrastructure](https://go.vansh.nyc/254) | San Francisco, CA, Remote | 13d |
-| **Allianz** | [New Grad 2027: TechSTART Associate](https://go.vansh.nyc/1Y1) | Minneapolis, MN | 19d |
+| **Allianz** | [New Grad 2027: TechSTART Associate](https://go.vansh.nyc/1Y1) | Minneapolis, MN | 20d |
 | **BNSF Railway** | [New Grad 2027: Technology Trainee](https://go.vansh.nyc/1XV) | Remote | 20d |
 | **Infinitive** | [New Grad 2027: Consultant, Technology](https://go.vansh.nyc/1WO) | Remote | 21d |
 | **CCT** | [Systems Consultant](https://go.vansh.nyc/1Uc) | Tulsa, OK | 23d |
